@@ -1,0 +1,284 @@
+{
+ "_note": "Fonti lette da scripts/aggregate.mjs. type: rss | jsonld | manual | openmeteo.",
+ "news": [
+  {
+   "id": "gnews",
+   "name": "Google News",
+   "type": "rss",
+   "gnews": true,
+   "filter": true,
+   "url": "https://news.google.com/rss/search?q=%22Tenerife%22%20when%3A7d&hl=es&gl=ES&ceid=ES:es"
+  }
+ ],
+ "events": [
+  {
+   "id": "redazione",
+   "name": "Redazione Lovetenerife",
+   "type": "manual",
+   "items": [
+    {
+     "title": "Certamen de Belenes de Santa Cruz",
+     "category": "cultura",
+     "start": "2026-12-10",
+     "end": "2027-01-06",
+     "town": "Santa Cruz de Tenerife",
+     "place": "Varios puntos de la ciudad",
+     "sponda": "norte",
+     "url": "https://www.atlanticohoy.com/santa-cruz/programa-completo-de-la-navidad-en-santa-cruz-de-tenerife-2026-todos-los-actos-fechas-y-horarios_1570902_102.html",
+     "sourceName": "Atlántico Hoy"
+    },
+    {
+     "title": "Ruta de Belenes de La Orotava",
+     "category": "cultura",
+     "start": "2026-11-27",
+     "end": "2027-01-06",
+     "town": "La Orotava",
+     "place": "Plaza del Ayuntamiento",
+     "sponda": "norte",
+     "url": "https://canarias.events/en/guides/christmas-in-tenerife/",
+     "sourceName": "Canarias Events"
+    },
+    {
+     "title": "Merkarte de Navidad",
+     "category": "mercato",
+     "start": "2026-12-11",
+     "end": "2027-01-15",
+     "town": "Santa Cruz de Tenerife",
+     "place": "Círculo de Bellas Artes",
+     "sponda": "norte",
+     "url": "https://www.atlanticohoy.com/santa-cruz/programa-completo-de-la-navidad-en-santa-cruz-de-tenerife-2026-todos-los-actos-fechas-y-horarios_1570902_102.html",
+     "sourceName": "Atlántico Hoy"
+    },
+    {
+     "title": "Feria de Navidad de La Orotava",
+     "category": "mercato",
+     "start": "2026-12-11",
+     "end": "2026-12-24",
+     "town": "La Orotava",
+     "place": "Plaza de la Constitución",
+     "sponda": "norte",
+     "url": "https://canarias.events/en/guides/christmas-in-tenerife/",
+     "sourceName": "Canarias Events"
+    },
+    {
+     "title": "Feria de Artesanía de Puerto de la Cruz",
+     "category": "mercato",
+     "start": "2026-12-11",
+     "end": "2026-12-13",
+     "town": "Puerto de la Cruz",
+     "place": "Plaza Reyes Católicos",
+     "sponda": "norte",
+     "url": "https://canarias.events/en/guides/christmas-in-tenerife/",
+     "sourceName": "Canarias Events"
+    },
+    {
+     "title": "Los Sabandeños y la Banda de Adeje",
+     "category": "cultura",
+     "start": "2026-12-12",
+     "end": "2026-12-12",
+     "town": "Adeje",
+     "place": "Auditorio de Adeje",
+     "sponda": "sur",
+     "url": "https://canarias.events/en/guides/christmas-in-tenerife/",
+     "sourceName": "Canarias Events"
+    },
+    {
+     "title": "Mercadillo Navideño de Santa Cruz",
+     "category": "mercato",
+     "start": "2026-12-16",
+     "end": "2027-01-06",
+     "town": "Santa Cruz de Tenerife",
+     "place": "Alameda del Duque de Santa Elena",
+     "sponda": "norte",
+     "url": "https://www.atlanticohoy.com/santa-cruz/programa-completo-de-la-navidad-en-santa-cruz-de-tenerife-2026-todos-los-actos-fechas-y-horarios_1570902_102.html",
+     "sourceName": "Atlántico Hoy"
+    },
+    {
+     "title": "Gastro Navidad Market",
+     "category": "sagra",
+     "start": "2026-12-16",
+     "end": "2027-01-06",
+     "town": "Santa Cruz de Tenerife",
+     "place": "Plaza de España",
+     "sponda": "norte",
+     "url": "https://canarias.events/en/guides/christmas-in-tenerife/",
+     "sourceName": "Canarias Events"
+    },
+    {
+     "title": "Concierto de la Banda Municipal y el Coro de Voces Blancas",
+     "category": "cultura",
+     "start": "2026-12-16",
+     "end": "2026-12-16",
+     "town": "Santa Cruz de Tenerife",
+     "place": "Plaza de La Candelaria",
+     "sponda": "norte",
+     "url": "https://www.atlanticohoy.com/santa-cruz/programa-completo-de-la-navidad-en-santa-cruz-de-tenerife-2026-todos-los-actos-fechas-y-horarios_1570902_102.html",
+     "sourceName": "Atlántico Hoy"
+    },
+    {
+     "title": "Parque Infantil PIT",
+     "category": "famiglie",
+     "start": "2026-12-18",
+     "end": "2027-01-05",
+     "town": "Santa Cruz de Tenerife",
+     "place": "Recinto Ferial",
+     "sponda": "norte",
+     "url": "https://canarias.events/en/guides/christmas-in-tenerife/",
+     "sourceName": "Canarias Events"
+    },
+    {
+     "title": "Mercadillo de Navidad de Santa Úrsula",
+     "category": "mercato",
+     "start": "2026-12-19",
+     "end": "2026-12-20",
+     "town": "Santa Úrsula",
+     "place": "Plaza de Santa Úrsula",
+     "sponda": "norte",
+     "url": "https://canarias.events/en/guides/christmas-in-tenerife/",
+     "sourceName": "Canarias Events"
+    },
+    {
+     "title": "Concierto de Navidad de Adeje",
+     "category": "cultura",
+     "start": "2026-12-21",
+     "end": "2026-12-21",
+     "town": "Adeje",
+     "place": "Auditorio de Adeje",
+     "sponda": "sur",
+     "url": "https://canarias.events/en/guides/christmas-in-tenerife/",
+     "sourceName": "Canarias Events"
+    },
+    {
+     "title": "Cabalgata de Papá Noel",
+     "category": "famiglie",
+     "start": "2026-12-22",
+     "end": "2026-12-22",
+     "town": "Santa Cruz de Tenerife",
+     "place": "Parque García Sanabria - Plaza de La Candelaria",
+     "sponda": "norte",
+     "url": "https://www.atlanticohoy.com/santa-cruz/programa-completo-de-la-navidad-en-santa-cruz-de-tenerife-2026-todos-los-actos-fechas-y-horarios_1570902_102.html",
+     "sourceName": "Atlántico Hoy"
+    },
+    {
+     "title": "Fin de Año Infantil",
+     "category": "famiglie",
+     "start": "2026-12-27",
+     "end": "2026-12-27",
+     "town": "Santa Cruz de Tenerife",
+     "place": "Plaza de La Candelaria",
+     "sponda": "norte",
+     "url": "https://www.atlanticohoy.com/santa-cruz/programa-completo-de-la-navidad-en-santa-cruz-de-tenerife-2026-todos-los-actos-fechas-y-horarios_1570902_102.html",
+     "sourceName": "Atlántico Hoy"
+    },
+    {
+     "title": "Fiesta de Fin de Año",
+     "category": "cultura",
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "town": "Santa Cruz de Tenerife",
+     "place": "Plaza de La Candelaria",
+     "sponda": "norte",
+     "url": "https://www.atlanticohoy.com/santa-cruz/programa-completo-de-la-navidad-en-santa-cruz-de-tenerife-2026-todos-los-actos-fechas-y-horarios_1570902_102.html",
+     "sourceName": "Atlántico Hoy"
+    },
+    {
+     "title": "Cabalgata de Reyes de Santa Cruz",
+     "category": "famiglie",
+     "start": "2027-01-05",
+     "end": "2027-01-05",
+     "town": "Santa Cruz de Tenerife",
+     "place": "Avenida de Bélgica - Plaza de La Candelaria",
+     "sponda": "norte",
+     "url": "https://www.atlanticohoy.com/santa-cruz/programa-completo-de-la-navidad-en-santa-cruz-de-tenerife-2026-todos-los-actos-fechas-y-horarios_1570902_102.html",
+     "sourceName": "Atlántico Hoy"
+    },
+    {
+     "title": "Cabalgata de Reyes de Puerto de la Cruz",
+     "category": "famiglie",
+     "start": "2027-01-05",
+     "end": "2027-01-05",
+     "town": "Puerto de la Cruz",
+     "place": "Plaza de la Iglesia",
+     "sponda": "norte",
+     "url": "https://canarias.events/en/guides/christmas-in-tenerife/",
+     "sourceName": "Canarias Events"
+    },
+    {
+     "title": "Carnaval de Santa Cruz: Gala Inaugural",
+     "category": "cultura",
+     "start": "2027-01-22",
+     "end": "2027-01-22",
+     "town": "Santa Cruz de Tenerife",
+     "place": "Santa Cruz de Tenerife",
+     "sponda": "norte",
+     "url": "https://www.teneriffa-news.com/en/news/tenerife-carnival-2027-new-dates_1464424.html",
+     "sourceName": "Teneriffa News"
+    },
+    {
+     "title": "Carnaval de Santa Cruz: Cabalgata Anunciadora",
+     "category": "cultura",
+     "start": "2027-02-19",
+     "end": "2027-02-19",
+     "town": "Santa Cruz de Tenerife",
+     "place": "Santa Cruz de Tenerife",
+     "sponda": "norte",
+     "url": "https://www.teneriffa-news.com/en/news/tenerife-carnival-2027-new-dates_1464424.html",
+     "sourceName": "Teneriffa News"
+    },
+    {
+     "title": "Carnaval de Santa Cruz: Coso",
+     "category": "cultura",
+     "start": "2027-02-23",
+     "end": "2027-02-23",
+     "town": "Santa Cruz de Tenerife",
+     "place": "Santa Cruz de Tenerife",
+     "sponda": "norte",
+     "url": "https://www.teneriffa-news.com/en/news/tenerife-carnival-2027-new-dates_1464424.html",
+     "sourceName": "Teneriffa News"
+    },
+    {
+     "title": "Carnaval de Santa Cruz: Entierro de la Sardina",
+     "category": "cultura",
+     "start": "2027-02-24",
+     "end": "2027-02-24",
+     "town": "Santa Cruz de Tenerife",
+     "place": "Santa Cruz de Tenerife",
+     "sponda": "norte",
+     "url": "https://www.teneriffa-news.com/en/news/tenerife-carnival-2027-new-dates_1464424.html",
+     "sourceName": "Teneriffa News"
+    },
+    {
+     "title": "Carnaval de Santa Cruz: Domingo de Piñata",
+     "category": "cultura",
+     "start": "2027-02-28",
+     "end": "2027-02-28",
+     "town": "Santa Cruz de Tenerife",
+     "place": "Santa Cruz de Tenerife",
+     "sponda": "norte",
+     "url": "https://www.teneriffa-news.com/en/news/tenerife-carnival-2027-new-dates_1464424.html",
+     "sourceName": "Teneriffa News"
+    }
+   ]
+  }
+ ],
+ "weather": [
+  {
+   "id": "santacruz",
+   "name": "Santa Cruz",
+   "lat": 28.4636,
+   "lon": -16.2518
+  },
+  {
+   "id": "puerto",
+   "name": "Puerto de la Cruz",
+   "lat": 28.4142,
+   "lon": -16.5449
+  },
+  {
+   "id": "cristianos",
+   "name": "Los Cristianos",
+   "lat": 28.0517,
+   "lon": -16.7166
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import Newsletter from '../components/Newsletter.astro';
+import { t, url, SEO, type Lang } from '../lib/i18n';
+import { routes, CATS, CAT, DIFF, oneWay, routePath, fmtKm } from '../lib/bike';
+import { crumbs } from '../lib/seo';
+interface Props { lang: Lang; alternates: Record<Lang, string> }
+const { lang, alternates } = Astro.props;
+const T = t(lang);
+const L = (o: Record<Lang, string>) => o[lang];
+const jsonld = crumbs([{ name: 'Lovetenerife', url: url(lang) }, { name: T.nav.bike, url: alternates[lang] }]);
+const intro = L({
+  it: `${routes.length} percorsi tra il nord, il Teide e il sud: le salite verso Anaga e La Orotava, la traversata di Las Cañadas e la strada da Los Cristianos ad Adeje. Per ognuno trovi distanza, dislivello, difficoltà, tracciato, profilo altimetrico e traccia GPX.`,
+  de: `${routes.length} Routen zwischen Norden, Teide und Süden: die Anstiege nach Anaga und La Orotava, die Fahrt durch Las Cañadas und die Straße von Los Cristianos nach Adeje. Zu jeder Route gibt es Distanz, Höhenmeter, Schwierigkeit, Verlauf, Höhenprofil und GPX-Track.`,
+  en: `${routes.length} routes across the north, Mount Teide and the south: the climbs to Anaga and La Orotava, the ride across Las Cañadas and the road from Los Cristianos to Adeje. Each comes with distance, climbing, difficulty, route outline, elevation profile and GPX track.`,
+  es: `${routes.length} rutas entre el norte, el Teide y el sur: las subidas a Anaga y La Orotava, la travesía de Las Cañadas y la carretera de Los Cristianos a Adeje. Cada una con distancia, desnivel, dificultad, trazado, perfil de altitud y track GPX.`,
+});
+const kmLabel = (r: any) => `${fmtKm(r.km, lang)} km${oneWay(r) ? ' ' + L({ it: 'solo andata', de: 'einfach', en: 'one way', es: 'solo ida' }) : ''}`;
+---
+<Base lang={lang} title={SEO.bike[lang].t} description={SEO.bike[lang].d} image="/img/hero-1.jpg" alternates={alternates} current="bike" jsonld={jsonld}>
+  <PageHead eyebrow={L({ it: 'Percorsi in bici', de: 'Radrouten', en: 'Bike routes', es: 'Rutas en bici' })} title={L({"it": "Tenerife in bici, dal mare al vulcano.", "de": "Teneriffa mit dem Rad, vom Meer zum Vulkan.", "en": "Tenerife by bike, from the sea to the volcano.", "es": "Tenerife en bici, del mar al volcán."})} intro={intro} crumbs={[['Lovetenerife', url(lang)], [T.nav.bike, '']]}>
+    <nav class="bk-chips" aria-label={T.nav.bike}>
+      {CATS.map((c) => <a class="chip" href={`#${c}`}>{CAT[c].label[lang]} <small>{routes.filter((r) => r.cat === c).length}</small></a>)}
+    </nav>
+  </PageHead>
+  <div class="wrap bk-page">
+    {CATS.map((c) => (
+      <section class="bk-cat" id={c}>
+        <div class="bk-cat-head">
+          <div>
+            <div class="eyebrow">{CAT[c].label[lang]}</div>
+            <h2>{CAT[c].claim[lang]}</h2>
+            <p>{CAT[c].intro[lang]}</p>
+          </div>
+        </div>
+        <div class="bk-grid">
+          {routes.filter((r) => r.cat === c).map((r) => { const p = routePath(r.poly, 320, 200, 18); return (
+            <a class="bk-card" href={url(lang, 'bike', r.slug)}>
+              <div class="bk-map">
+                <svg viewBox="0 0 320 200" aria-hidden="true"><path d={p.d} />{p.start && <circle cx={p.start[0]} cy={p.start[1]} r="5" />}</svg>
+                <span class="bk-n">{String(r.n).padStart(2, '0')}</span>
+              </div>
+              <div class="bk-body">
+                <span class={`bk-diff d-${r.diff}`}>{DIFF[r.diff][lang]}</span>
+                <h3>{r.name}</h3>
+                <div class="bk-stats"><span>{kmLabel(r)}</span><span>↗ {r.gain} m</span></div>
+                <p>{r.start.split(',')[0]}{r.family ? L({ it: ' · per famiglie', de: ' · für Familien', en: ' · family-friendly', es: ' · para familias' }) : ''}</p>
+              </div>
+            </a>
+          ); })}
+        </div>
+      </section>
+    ))}
+    <aside class="bk-info">
+      <div>
+        <h2>{L({ it: 'Pedalare in sicurezza', de: 'Sicher unterwegs', en: 'Ride safely', es: 'Pedalea seguro' })}</h2>
+        <ul>
+          <li>{L({ it: 'Casco sempre, e bici controllata prima di partire: freni, luci e gomme.', de: 'Immer Helm tragen und das Rad vor der Fahrt prüfen: Bremsen, Licht und Reifen.', en: 'Always wear a helmet and check your bike before setting off: brakes, lights and tyres.', es: 'Lleva siempre casco y revisa la bici antes de salir: frenos, luces y ruedas.' })}</li>
+          <li>{L({ it: 'Luci accese e catarifrangenti, soprattutto al tramonto e sulle strade di collina.', de: 'Licht an und Reflektoren, vor allem bei Sonnenuntergang und auf den Hügelstraßen.', en: 'Lights on and reflectors, especially at sunset and on hill roads.', es: 'Luces encendidas y catadióptricos, sobre todo al atardecer y en las carreteras de montaña.' })}</li>
+          <li>{L({ it: 'Segnala ogni manovra, mantieni la distanza e niente telefono durante la marcia.', de: 'Jedes Manöver anzeigen, Abstand halten und kein Handy während der Fahrt.', en: 'Signal every move, keep your distance and no phone while riding.', es: 'Señaliza cada maniobra, mantén la distancia y nada de móvil mientras pedaleas.' })}</li>
+          <li>{L({ it: 'Porta con te acqua, un kit di riparazione e i documenti.', de: 'Wasser, Flickzeug und Ausweis dabeihaben.', en: 'Carry water, a repair kit and your ID.', es: 'Lleva agua, un kit de reparación y tu documentación.' })}</li>
+        </ul>
+      </div>
+      <div>
+        <h2>{L({ it: 'E-bike e strade', de: 'E-Bike und Straßen', en: 'E-bikes and roads', es: 'E-bike y carreteras' })}</h2>
+        <p>{L({"it": "Le strade di Tenerife salgono quasi sempre: dal mare al Teide ci sono oltre 2.000 metri di dislivello. L'e-bike, da noleggiare sull'isola, aiuta molto. Nel parco nazionale e sulle strade di montagna tieni conto di vento, freddo e nebbia.", "de": "Die Straßen auf Teneriffa führen fast immer bergauf: vom Meer zum Teide sind es über 2.000 Höhenmeter. Ein E-Bike, das man auf der Insel mieten kann, hilft sehr. Im Nationalpark und auf Bergstraßen mit Wind, Kälte und Nebel rechnen.", "en": "Tenerife’s roads almost always climb: from the sea to Mount Teide there are over 2,000 metres of ascent. An e-bike, rented on the island, helps a lot. In the national park and on mountain roads, allow for wind, cold and mist.", "es": "Las carreteras de Tenerife casi siempre suben: del mar al Teide hay más de 2.000 metros de desnivel. La e-bike, de alquiler en la isla, ayuda mucho. En el parque nacional y en las carreteras de montaña ten en cuenta viento, frío y niebla."})}</p>
+        <p><a class="lnk" href={url(lang, 'mercati')}>{L({ it: 'I mercati della settimana', de: 'Die Wochenmärkte', en: 'Weekly markets', es: 'Mercados semanales' })} →</a><br /><a class="lnk" href={url(lang, 'esperienze')}>{L({"it": "Cosa fare a Tenerife", "de": "Erlebnisse auf Teneriffa", "en": "Things to do in Tenerife", "es": "Qué hacer en Tenerife"})} →</a></p>
+      </div>
+    </aside>
+    <p class="verify">{L({ it: 'Tracciati calcolati su dati © OpenStreetMap contributors (ODbL). ', de: 'Routen berechnet mit Daten © OpenStreetMap contributors (ODbL). ', en: 'Routes calculated from © OpenStreetMap contributors data (ODbL). ', es: 'Rutas calculadas con datos © OpenStreetMap contributors (ODbL). ' })}{L({ it: 'Le condizioni di strade, ciclabili e sentieri cambiano con meteo e stagioni: prima di partire verifica il percorso e le tue capacità.', de: 'Der Zustand von Straßen, Radwegen und Pfaden ändert sich mit Wetter und Jahreszeit: Route und eigene Fähigkeiten vor dem Start prüfen.', en: 'Road, cycle path and trail conditions change with weather and seasons: check the route and your own ability before setting off.', es: 'El estado de carreteras, carriles bici y senderos cambia con el tiempo y las estaciones: antes de salir, comprueba la ruta y tu propio nivel.' })}</p>
+  </div>
+  <Newsletter lang={lang} />
+</Base>

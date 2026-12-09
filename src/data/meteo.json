@@ -1,0 +1,44 @@
+{
+ "updated": null,
+ "points": [
+  {
+   "id": "santacruz",
+   "name": "Santa Cruz",
+   "lat": 28.4636,
+   "lon": -16.2518,
+   "temp": null,
+   "code": null,
+   "wind": null,
+   "gust": null,
+   "dir": null,
+   "dirName": "",
+   "time": null
+  },
+  {
+   "id": "puerto",
+   "name": "Puerto de la Cruz",
+   "lat": 28.4142,
+   "lon": -16.5449,
+   "temp": null,
+   "code": null,
+   "wind": null,
+   "gust": null,
+   "dir": null,
+   "dirName": "",
+   "time": null
+  },
+  {
+   "id": "cristianos",
+   "name": "Los Cristianos",
+   "lat": 28.0517,
+   "lon": -16.7166,
+   "temp": null,
+   "code": null,
+   "wind": null,
+   "gust": null,
+   "dir": null,
+   "dirName": "",
+   "time": null
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "_note": "Spazio In evidenza in collaborazione con GetYourGuide (affiliazione). Prezzi non indicati: si vedono su GetYourGuide.",
+ "partnerId": "WYIJT6O",
+ "pricesChecked": null,
+ "themes": [
+  {
+   "q": "Teide",
+   "img": "/img/gyg-teide.jpg",
+   "cat": "sport",
+   "place": "Teide",
+   "t": {
+    "it": "Teide, tour ed escursioni",
+    "de": "Teide, Touren und Ausflüge",
+    "en": "Mount Teide, tours and trips",
+    "es": "Teide, tours y excursiones"
+   },
+   "s": {
+    "it": "Funivia, stelle e Las Cañadas",
+    "de": "Seilbahn, Sterne und Las Cañadas",
+    "en": "Cable car, stargazing and Las Cañadas",
+    "es": "Teleférico, estrellas y Las Cañadas"
+   },
+   "dur": {
+    "it": "3-9 ore",
+    "de": "3-9 Stunden",
+    "en": "3-9 hours",
+    "es": "3-9 horas"
+   }
+  },
+  {
+   "q": "Tenerife whale watching",
+   "img": "/img/gyg-cetacei.jpg",
+   "cat": "barca",
+   "place": "Costa Adeje",
+   "t": {
+    "it": "Cetacei e uscite in barca",
+    "de": "Wale und Bootstouren",
+    "en": "Whale watching and boat trips",
+    "es": "Avistamiento de cetáceos y barco"
+   },
+   "s": {
+    "it": "Dal sud e da Los Gigantes",
+    "de": "Ab dem Süden und Los Gigantes",
+    "en": "From the south and Los Gigantes",
+    "es": "Desde el sur y Los Gigantes"
+   },
+   "dur": {
+    "it": "2-5 ore",
+    "de": "2-5 Stunden",
+    "en": "2-5 hours",
+    "es": "2-5 horas"
+   }
+  },
+  {
+   "q": "Loro Parque",
+   "img": "/img/gyg-loro.jpg",
+   "cat": "famiglie",
+   "place": "Puerto de la Cruz",
+   "t": {
+    "it": "Loro Parque, biglietti",
+    "de": "Loro Parque, Tickets",
+    "en": "Loro Parque, tickets",
+    "es": "Loro Parque, entradas"
+   },
+   "s": {
+    "it": "Il parco di Puerto de la Cruz",
+    "de": "Der Park in Puerto de la Cruz",
+    "en": "The park in Puerto de la Cruz",
+    "es": "El parque de Puerto de la Cruz"
+   },
+   "dur": {
+    "it": "1 giorno",
+    "de": "1 Tag",
+    "en": "1 day",
+    "es": "1 día"
+   }
+  },
+  {
+   "q": "Siam Park",
+   "img": "/img/gyg-siam.jpg",
+   "cat": "famiglie",
+   "place": "Costa Adeje",
+   "t": {
+    "it": "Siam Park, biglietti",
+    "de": "Siam Park, Tickets",
+    "en": "Siam Park, tickets",
+    "es": "Siam Park, entradas"
+   },
+   "s": {
+    "it": "Il parco acquatico della Costa Adeje",
+    "de": "Der Wasserpark an der Costa Adeje",
+    "en": "The water park in Costa Adeje",
+    "es": "El parque acuático de Costa Adeje"
+   },
+   "dur": {
+    "it": "1 giorno",
+    "de": "1 Tag",
+    "en": "1 day",
+    "es": "1 día"
+   }
+  }
+ ],
+ "places": {
+  "santa-cruz-de-tenerife": "Santa Cruz de Tenerife",
+  "la-laguna": "La Laguna",
+  "puerto-de-la-cruz": "Puerto de la Cruz",
+  "costa-adeje": "Costa Adeje",
+  "teide-national-park": "Teide"
+ }
+}

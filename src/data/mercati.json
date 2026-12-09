@@ -1,0 +1,228 @@
+{
+ "_note": "Natale 2026 da atlanticohoy.com e canarias.events; mercati settimanali da webtenerife.co.uk e mercadillos.org, raccolti il 9 dicembre 2026.",
+ "updated": "2026-12-09",
+ "page": {
+  "brand": "Lovetenerife",
+  "email": "info@lovetenerife.eu",
+  "title": {
+   "it": "Mercati sull'isola.",
+   "de": "Märkte auf der Insel.",
+   "en": "Markets on the island.",
+   "es": "Mercados en la isla."
+  },
+  "intro": {
+   "it": "Il mercatino di Natale dell'Alameda del Duque a Santa Cruz, le fiere di Natale del nord e i mercati del contadino del fine settimana.",
+   "de": "Der Weihnachtsmarkt an der Alameda del Duque in Santa Cruz, die Weihnachtsmärkte im Norden und die Bauernmärkte am Wochenende.",
+   "en": "The Christmas market on the Alameda del Duque in Santa Cruz, the Christmas fairs of the north and the weekend farmers’ markets.",
+   "es": "El mercadillo navideño de la Alameda del Duque en Santa Cruz, las ferias de Navidad del norte y los mercadillos del agricultor del fin de semana."
+  },
+  "weeklyIntro": {
+   "it": "I mercadillos del agricultor vendono frutta, verdura, formaggio di capra, miele e vino dell'isola. Il Mercado de Nuestra Señora de África a Santa Cruz e il mercato di La Laguna sono aperti tutte le mattine.",
+   "de": "Auf den Mercadillos del Agricultor gibt es Obst, Gemüse, Ziegenkäse, Honig und Wein von der Insel. Der Mercado de Nuestra Señora de África in Santa Cruz und der Markt von La Laguna sind jeden Vormittag geöffnet.",
+   "en": "The mercadillos del agricultor sell island fruit, vegetables, goat’s cheese, honey and wine. The Mercado de Nuestra Señora de África in Santa Cruz and the La Laguna market are open every morning.",
+   "es": "Los mercadillos del agricultor venden fruta, verdura, queso de cabra, miel y vino de la isla. El Mercado de Nuestra Señora de África en Santa Cruz y el mercado de La Laguna abren todas las mañanas."
+  }
+ },
+ "christmas": [
+  {
+   "name": "Mercadillo Navideño",
+   "town": "Santa Cruz de Tenerife",
+   "where": "Alameda del Duque de Santa Elena",
+   "sponda": "norte",
+   "from": "2026-12-16",
+   "to": "2027-01-06",
+   "hours": {
+    "it": "Tutti i giorni 10-22",
+    "de": "Täglich 10-22 Uhr",
+    "en": "Daily 10 am to 10 pm",
+    "es": "Todos los días de 10 a 22 h"
+   },
+   "text": {
+    "it": "Le casette di Natale sul viale tra Plaza de España e il porto, nel programma di Natale del Comune di Santa Cruz.",
+    "de": "Weihnachtsbuden auf der Promenade zwischen Plaza de España und Hafen, im Weihnachtsprogramm der Stadt Santa Cruz.",
+    "en": "Christmas stalls on the promenade between Plaza de España and the port, part of the City of Santa Cruz Christmas programme.",
+    "es": "Las casetas navideñas en el paseo entre la Plaza de España y el puerto, dentro del programa de Navidad del Ayuntamiento de Santa Cruz."
+   },
+   "url": "https://www.atlanticohoy.com/santa-cruz/programa-completo-de-la-navidad-en-santa-cruz-de-tenerife-2026-todos-los-actos-fechas-y-horarios_1570902_102.html"
+  },
+  {
+   "name": "Gastro Navidad Market",
+   "town": "Santa Cruz de Tenerife",
+   "where": "Plaza de España",
+   "sponda": "norte",
+   "from": "2026-12-16",
+   "to": "2027-01-06",
+   "text": {
+    "it": "Banchi di cucina accanto al grande albero di Natale di Plaza de España, a ingresso libero.",
+    "de": "Essensstände neben dem großen Weihnachtsbaum auf der Plaza de España, Eintritt frei.",
+    "en": "Food stalls next to the big Christmas tree in Plaza de España, free entry.",
+    "es": "Puestos gastronómicos junto al gran árbol de Navidad de la Plaza de España, con entrada libre."
+   },
+   "url": "https://canarias.events/en/guides/christmas-in-tenerife/"
+  },
+  {
+   "name": "Merkarte de Navidad",
+   "town": "Santa Cruz de Tenerife",
+   "where": "Círculo de Bellas Artes",
+   "sponda": "norte",
+   "from": "2026-12-11",
+   "to": "2027-01-15",
+   "text": {
+    "it": "Il mercato dell'artigianato del Cabildo, con pezzi fatti a mano dagli artigiani di Tenerife.",
+    "de": "Der Kunsthandwerksmarkt des Cabildo mit Handarbeiten von Kunsthandwerkern aus Teneriffa.",
+    "en": "The Cabildo craft market, with handmade pieces by Tenerife artisans.",
+    "es": "El mercado de artesanía del Cabildo, con piezas hechas a mano por artesanos de Tenerife."
+   },
+   "url": "https://www.atlanticohoy.com/santa-cruz/programa-completo-de-la-navidad-en-santa-cruz-de-tenerife-2026-todos-los-actos-fechas-y-horarios_1570902_102.html"
+  },
+  {
+   "name": "Feria de Navidad",
+   "town": "La Orotava",
+   "where": "Plaza de la Constitución",
+   "sponda": "norte",
+   "from": "2026-12-11",
+   "to": "2026-12-24",
+   "text": {
+    "it": "La fiera di Natale nel centro storico, a due passi dalla Ruta de Belenes.",
+    "de": "Der Weihnachtsmarkt in der Altstadt, nur ein paar Schritte von der Ruta de Belenes.",
+    "en": "The Christmas fair in the old town, a short walk from the Ruta de Belenes nativity trail.",
+    "es": "La feria navideña en el casco histórico, a un paso de la Ruta de Belenes."
+   },
+   "url": "https://canarias.events/en/guides/christmas-in-tenerife/"
+  },
+  {
+   "name": "Feria de Artesanía",
+   "town": "Puerto de la Cruz",
+   "where": "Plaza Reyes Católicos",
+   "sponda": "norte",
+   "from": "2026-12-11",
+   "to": "2026-12-13",
+   "hours": {
+    "it": "10-14 e 16-20",
+    "de": "10-14 und 16-20 Uhr",
+    "en": "10 am to 2 pm and 4 to 8 pm",
+    "es": "De 10 a 14 y de 16 a 20 h"
+   },
+   "text": {
+    "it": "Tre giorni di artigianato in piazza, per i regali di Natale.",
+    "de": "Drei Tage Kunsthandwerk auf dem Platz, für Weihnachtsgeschenke.",
+    "en": "Three days of crafts in the square, for Christmas presents.",
+    "es": "Tres días de artesanía en la plaza, para los regalos de Navidad."
+   },
+   "url": "https://canarias.events/en/guides/christmas-in-tenerife/"
+  },
+  {
+   "name": "Mercadillo de Navidad",
+   "town": "Santa Úrsula",
+   "where": "Plaza de Santa Úrsula",
+   "sponda": "norte",
+   "from": "2026-12-19",
+   "to": "2026-12-20",
+   "hours": {
+    "it": "10-20",
+    "de": "10-20 Uhr",
+    "en": "10 am to 8 pm",
+    "es": "De 10 a 20 h"
+   },
+   "text": {
+    "it": "Un fine settimana di bancarelle nella piazza del paese.",
+    "de": "Ein Wochenende mit Ständen auf dem Dorfplatz.",
+    "en": "A weekend of stalls in the town square.",
+    "es": "Un fin de semana de puestos en la plaza del pueblo."
+   },
+   "url": "https://canarias.events/en/guides/christmas-in-tenerife/"
+  }
+ ],
+ "markets": [
+  {
+   "day": 6,
+   "town": "Tacoronte",
+   "where": "Ctra. Tacoronte-Tejina, km 3,5",
+   "sponda": "norte",
+   "type": "agricolo",
+   "weeks": null,
+   "season": null,
+   "hours": "8-14"
+  },
+  {
+   "day": 0,
+   "town": "Tacoronte",
+   "where": "Ctra. Tacoronte-Tejina, km 3,5",
+   "sponda": "norte",
+   "type": "agricolo",
+   "weeks": null,
+   "season": null,
+   "hours": "8-14"
+  },
+  {
+   "day": 6,
+   "town": "La Orotava",
+   "where": "Calle Educadora Lucía Mesa",
+   "sponda": "norte",
+   "type": "agricolo",
+   "weeks": null,
+   "season": null,
+   "hours": "8-13.30"
+  },
+  {
+   "day": 6,
+   "town": "Adeje",
+   "where": "Calle Archajara 5",
+   "sponda": "sur",
+   "type": "agricolo",
+   "weeks": null,
+   "season": null,
+   "hours": "8-14"
+  },
+  {
+   "day": 0,
+   "town": "Adeje",
+   "where": "Calle Archajara 5",
+   "sponda": "sur",
+   "type": "agricolo",
+   "weeks": null,
+   "season": null,
+   "hours": "8-14"
+  },
+  {
+   "day": 2,
+   "town": "Los Cristianos",
+   "where": "Paseo marítimo",
+   "sponda": "sur",
+   "type": "artigianato",
+   "weeks": null,
+   "season": null,
+   "hours": "9-14"
+  },
+  {
+   "day": 0,
+   "town": "Los Cristianos",
+   "where": "Paseo marítimo",
+   "sponda": "sur",
+   "type": "artigianato",
+   "weeks": null,
+   "season": null,
+   "hours": "9-14"
+  },
+  {
+   "day": 4,
+   "town": "Costa Adeje",
+   "where": "Playa del Duque",
+   "sponda": "sur",
+   "type": "artigianato",
+   "weeks": null,
+   "season": null,
+   "hours": "9-14"
+  },
+  {
+   "day": 6,
+   "town": "Costa Adeje",
+   "where": "Playa del Duque",
+   "sponda": "sur",
+   "type": "artigianato",
+   "weeks": null,
+   "season": null,
+   "hours": "9-14"
+  }
+ ]
+}
