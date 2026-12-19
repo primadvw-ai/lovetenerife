@@ -1,44 +1,44 @@
 {
- "updated": "2026-12-19T05:22:26.087Z",
+ "updated": "2026-12-19T14:15:59.335Z",
  "points": [
   {
    "id": "santacruz",
    "name": "Santa Cruz",
    "lat": 28.4636,
    "lon": -16.2518,
-   "temp": 18.3,
-   "code": 1,
-   "wind": 9.3,
-   "gust": 20.9,
-   "dir": 324,
+   "temp": 23.2,
+   "code": 2,
+   "wind": 14.7,
+   "gust": 30.6,
+   "dir": 329,
    "dirName": "NO",
-   "time": "2026-12-19T06:15"
+   "time": "2026-12-19T15:15"
   },
   {
    "id": "puerto",
    "name": "Puerto de la Cruz",
    "lat": 28.4142,
    "lon": -16.5449,
-   "temp": 17.5,
-   "code": 3,
-   "wind": 2.9,
-   "gust": 8.3,
-   "dir": 83,
-   "dirName": "E",
-   "time": "2026-12-19T06:15"
+   "temp": 21.4,
+   "code": 2,
+   "wind": 8.5,
+   "gust": 19.1,
+   "dir": 348,
+   "dirName": "N",
+   "time": "2026-12-19T15:15"
   },
   {
    "id": "cristianos",
    "name": "Los Cristianos",
    "lat": 28.0517,
    "lon": -16.7166,
-   "temp": 15.2,
-   "code": 0,
-   "wind": 6.8,
-   "gust": 11.2,
-   "dir": 3,
-   "dirName": "N",
-   "time": "2026-12-19T06:15"
+   "temp": 22.7,
+   "code": 1,
+   "wind": 7.7,
+   "gust": 15.1,
+   "dir": 221,
+   "dirName": "SO",
+   "time": "2026-12-19T15:15"
   }
  ]
 }
