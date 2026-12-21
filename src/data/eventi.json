@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T20:08:27.510Z",
+ "updated": "2026-12-21T05:48:46.327Z",
  "events": [
   {
    "id": "ruta-de-belenes-de-la-orotava-2026-11-27",
@@ -87,19 +87,6 @@
    "end": "2027-01-05",
    "town": "Santa Cruz de Tenerife",
    "place": "Recinto Ferial",
-   "sponda": "norte",
-   "url": "https://canarias.events/en/guides/christmas-in-tenerife/",
-   "sourceName": "Canarias Events",
-   "source": "redazione"
-  },
-  {
-   "id": "mercadillo-de-navidad-de-santa-ursula-2026-12-19",
-   "category": "mercato",
-   "title": "Mercadillo de Navidad de Santa Úrsula",
-   "start": "2026-12-19",
-   "end": "2026-12-20",
-   "town": "Santa Úrsula",
-   "place": "Plaza de Santa Úrsula",
    "sponda": "norte",
    "url": "https://canarias.events/en/guides/christmas-in-tenerife/",
    "sourceName": "Canarias Events",
