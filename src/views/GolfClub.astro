@@ -1,0 +1,62 @@
+---
+import Base from '../layouts/Base.astro';
+import { url, type Lang } from '../lib/i18n';
+import { clubs, groupLabel, holesLabel, claimMail, type GolfClub } from '../lib/golf';
+import { crumbs } from '../lib/seo';
+interface Props { lang: Lang; c: GolfClub; alternates: Record<Lang, string> }
+const { lang, c, alternates } = Astro.props;
+const L = (o: Record<Lang, string>) => o[lang];
+const zone = groupLabel(c.group, lang);
+const hl = holesLabel(c, lang);
+const title = L({ en: `${c.name}, ${c.holes ? `${c.holes}-hole golf course` : 'golf driving range'} in ${c.town}`, es: `${c.name}, ${c.holes ? `campo de golf de ${c.holes} hoyos` : 'campo de prácticas de golf'} en ${c.town}`, it: `${c.name}, ${c.holes ? `golf ${c.holes} buche` : 'campo pratica golf'} a ${c.town}`, de: `${c.name}, ${c.holes ? `${c.holes}-Loch-Golfplatz` : 'Golf Driving Range'} in ${c.town}` });
+const summary = `${c.layout[lang]}. ${c.desc[lang]}`;
+const near = clubs.filter((x) => x.slug !== c.slug).sort((a, b) => Number(b.group === c.group) - Number(a.group === c.group)).slice(0, 4);
+const jsonld = [
+  { '@context': 'https://schema.org', '@type': 'GolfCourse', name: c.name, description: c.desc[lang], url: c.site, address: { '@type': 'PostalAddress', addressLocality: c.town.replace(/\s*\(.*\)/, ''), addressCountry: /\(CH\)/.test(c.town) ? 'CH' : 'ES' } },
+  crumbs([{ name: 'Lovetenerife', url: url(lang) }, { name: 'Golf', url: url(lang, 'golf') }, { name: c.name, url: alternates[lang] }]),
+];
+---
+<Base lang={lang} title={title} description={summary.slice(0, 158)} image="/img/loc-teide.jpg" alternates={alternates} current="golf" jsonld={jsonld}>
+  <div class="detail wrap br-detail">
+    <article class="detail-main">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href={url(lang)}>Lovetenerife</a><span aria-hidden="true">/</span><a href={url(lang, 'golf')}>Golf</a><span aria-hidden="true">/</span><a href={`${url(lang, 'golf')}#${c.group}`}>{zone}</a></nav>
+      <span class="tag">Golf · {hl}</span>
+      <h1>{c.name}</h1>
+      <p class="lead-text">{c.desc[lang]}</p>
+      <div class="facts">
+        <div><span>{L({ en: "Course", es: "Campo", it: "Campo", de: "Platz" })}</span><b>{hl}</b></div>
+        {c.par && <div><span>Par</span><b>{c.par}</b></div>}
+        <div><span>{L({ en: "Where", es: "Dónde", it: "Dove", de: "Wo" })}</span><b>{c.town}</b></div>
+        <div><span>Hotel</span><b>{c.hotel ? L({ en: "Yes", es: "Sí", it: "Sì", de: "Ja" }) : L({ en: "No", es: "No", it: "No", de: "Nein" })}</b></div>
+      </div>
+      <div class="prose">
+        <h2>{L({ en: "The course", es: "El campo", it: "Il campo", de: "Der Platz" })}</h2>
+        <p>{c.layout[lang]}. {L({ en: `Location: ${c.town} (${zone}).`, es: `Se encuentra en ${c.town} (${zone}).`, it: `Si trova a ${c.town} (${zone}).`, de: `Lage: ${c.town} (${zone}).` })}</p>
+        <h2>{L({ en: "Green fees and tee times", es: "Green fees y tee times", it: "Green fee e tee time", de: "Greenfee und Startzeiten" })}</h2>
+        <p>{L({ en: "Rates, opening times, playing requirements (handicap or federation card) and tee time booking are on the club website, which updates them season by season.", es: "Tarifas, horarios, requisitos de acceso (hándicap o licencia federativa) y reserva de tee times están en la web del club, que los actualiza cada temporada.", it: "Tariffe, orari di apertura, requisiti di accesso (handicap o tessera federale) e prenotazione dei tee time si trovano sul sito del circolo, che li aggiorna stagione per stagione.", de: "Preise, Öffnungszeiten, Spielberechtigung (Handicap oder Verbandsausweis) und Startzeitbuchung finden Sie auf der Website des Clubs, die sie Saison für Saison aktualisiert." })}</p>
+      </div>
+    </article>
+    <aside class="aside">
+      <h2 style="font-size:24px">{L({ en: "Book a tee time", es: "Reserva tu tee time", it: "Prenota il tee time", de: "Startzeit buchen" })}</h2>
+      <p>{L({ en: "Green fees, times and availability directly from the club.", es: "Green fees, horarios y disponibilidad directamente con el club.", it: "Green fee, orari e disponibilità direttamente dal circolo.", de: "Greenfee, Zeiten und Verfügbarkeit direkt beim Club." })}</p>
+      <a class="btn btn-primary" href={c.site} target="_blank" rel="noopener nofollow">{L({ en: "Club website", es: "Web del club", it: "Sito del circolo", de: "Website des Clubs" })}</a>
+      <div class="gf-owner">
+        <b>{L({ en: "Is this your club?", es: "¿Gestiona este club?", it: "Gestite questo circolo?", de: "Ist das Ihr Club?" })}</b>
+        <p>{L({ en: "Listing compiled by our editors from public information. Complete it with photos, your own texts, tee times and hotel packages.", es: "Ficha elaborada por la redacción con información pública. Complétela con fotos, textos propios, tee times y paquetes con hotel.", it: "Scheda compilata dalla redazione con informazioni pubbliche. Completatela con foto, testi vostri, tee time e pacchetti con hotel.", de: "Eintrag der Redaktion aus öffentlichen Informationen. Ergänzen Sie ihn mit Fotos, eigenen Texten, Startzeiten und Hotelpaketen." })}</p>
+        <a class="lnk" href={claimMail(c)}>{L({ en: "Complete the listing", es: "Completa la ficha", it: "Completa la scheda", de: "Eintrag vervollständigen" })} →</a>
+      </div>
+    </aside>
+  </div>
+  <section class="wrap br-more">
+    <h2>{L({ en: "More golf courses on Tenerife", es: "Más campos de golf en Tenerife", it: "Altri campi a Tenerife", de: "Weitere Golfplätze auf Teneriffa" })}</h2>
+    <div class="bk-grid">
+      {near.map((x) => (
+        <a class="bk-card gf-card" href={url(lang, 'golf', x.slug)}>
+          <div class="gf-top">{x.holes ? <span class="gf-num">{x.holes}</span> : <span class="gf-num sm">Range</span>}<span class="gf-unit">{x.holes ? L({ en: "holes", es: "hoyos", it: "buche", de: "Loch" }) : ''}</span></div>
+          <div class="bk-body"><h3>{x.name}</h3><p>{x.town}</p></div>
+        </a>
+      ))}
+    </div>
+    <p><a class="lnk" href={url(lang, 'golf')}>{L({ en: `All ${clubs.length} clubs`, es: `Los ${clubs.length} clubes`, it: `Tutti i ${clubs.length} circoli`, de: `Alle ${clubs.length} Clubs` })} →</a></p>
+  </section>
+</Base>

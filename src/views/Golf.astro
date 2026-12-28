@@ -1,0 +1,59 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import Newsletter from '../components/Newsletter.astro';
+import { t, url, SEO, type Lang } from '../lib/i18n';
+import { clubs, GROUPS } from '../lib/golf';
+import { crumbs } from '../lib/seo';
+interface Props { lang: Lang; alternates: Record<Lang, string> }
+const { lang, alternates } = Astro.props;
+const T = t(lang);
+const L = (o: Record<Lang, string>) => o[lang];
+const jsonld = [
+  crumbs([{ name: 'Lovetenerife', url: url(lang) }, { name: 'Golf', url: alternates[lang] }]),
+  { '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: clubs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, url: `https://lovetenerife.eu${url(lang, 'golf', c.slug)}`, name: c.name })) },
+];
+const intro = L({ en: `${clubs.length} courses, nearly all in the sunny south, plus the historic Real Club and Seve Ballesteros's course in the north. With mild temperatures all year, winter is the best season: for each course you'll find holes, layout, whether there's a hotel and the website for green fees and tee times.`, es: `${clubs.length} campos, casi todos en el soleado sur, además del histórico Real Club y el campo de Seve Ballesteros en el norte. Con temperaturas suaves todo el año, el invierno es la mejor temporada: para cada campo encontrarás hoyos, recorrido, si hay hotel y la web para green fees y tee times.`, it: `${clubs.length} campi, quasi tutti nel sud soleggiato, con il Real Club storico e il campo di Seve Ballesteros al nord. Con temperature miti tutto l'anno, l'inverno è la stagione migliore: per ogni campo trovi buche, percorso, la presenza di un hotel e il sito per green fee e tee time.`, de: `${clubs.length} Plätze, fast alle im sonnigen Süden, dazu der historische Real Club und der Platz von Seve Ballesteros im Norden. Bei milden Temperaturen das ganze Jahr ist der Winter die beste Saison: Zu jedem Platz gibt es Löcher, Kurs, Hotel und die Website für Greenfee und Startzeiten.` });
+---
+<Base lang={lang} title={SEO.golf[lang].t} description={SEO.golf[lang].d} image="/img/loc-teide.jpg" alternates={alternates} current="golf" jsonld={jsonld}>
+  <PageHead eyebrow="Golf" title={L({ en: "Golf on Tenerife, all year round between the ocean and Teide.", es: "Golf en Tenerife, todo el año entre el océano y el Teide.", it: "Tenerife in golf, tutto l'anno tra oceano e Teide.", de: "Golf auf Teneriffa, das ganze Jahr zwischen Ozean und Teide." })} intro={intro} crumbs={[['Lovetenerife', url(lang)], ['Golf', '']]}>
+    <nav class="bk-chips" aria-label="Golf">
+      {GROUPS.map((g) => <a class="chip" href={`#${g.key}`}>{g.label[lang]} <small>{clubs.filter((c) => c.group === g.key).length}</small></a>)}
+    </nav>
+  </PageHead>
+  <div class="wrap bk-page">
+    {GROUPS.map((g) => (
+      <section class="bk-cat" id={g.key}>
+        <div class="bk-cat-head"><div><div class="eyebrow">Golf</div><h2>{g.label[lang]}</h2></div></div>
+        <div class="bk-grid">
+          {clubs.filter((c) => c.group === g.key).map((c) => (
+            <a class="bk-card gf-card" href={url(lang, 'golf', c.slug)}>
+              <div class="gf-top">
+                {c.holes ? <span class="gf-num">{c.holes}</span> : <span class="gf-num sm">Range</span>}
+                <span class="gf-unit">{c.holes ? L({ en: "holes", es: "hoyos", it: "buche", de: "Loch" }) : L({ en: "practice only", es: "solo prácticas", it: "campo pratica", de: "Übungsanlage" })}</span>
+                {c.hotel && <span class="gf-hotel">{L({ en: "With hotel", es: "Con hotel", it: "Con hotel", de: "Mit Hotel" })}</span>}
+              </div>
+              <div class="bk-body">
+                <h3>{c.name}</h3>
+                <p>{c.town}</p>
+                <p class="gf-lay">{c.layout[lang]}</p>
+              </div>
+            </a>
+          ))}
+        </div>
+      </section>
+    ))}
+    <aside class="bk-info gf-claim">
+      <div>
+        <h2>{L({ en: "Do you run a golf course on Tenerife?", es: "¿Gestiona un campo en Tenerife?", it: "Gestite un campo a Tenerife?", de: "Sie führen einen Golfplatz auf Teneriffa?" })}</h2>
+        <p>{L({ en: "The listings on this page are compiled by our editors from public information. By completing your listing you add photos, your own texts, tee time booking, green fees and hotel packages, with enquiries going straight to you, commission-free.", es: "Las fichas de esta página las elabora la redacción con información pública. Al completar su ficha añade fotos, textos propios, reserva de tee times, green fees y paquetes con hotel, con las solicitudes llegando directamente a usted, sin comisiones.", it: "Le schede di questa pagina sono compilate dalla redazione con le informazioni pubbliche. Completando la scheda aggiungete foto, testi vostri, prenotazione dei tee time, green fee e pacchetti con hotel, con le richieste che arrivano direttamente a voi, senza commissioni.", de: "Die Einträge auf dieser Seite hat die Redaktion aus öffentlichen Informationen erstellt. Wenn Sie Ihren Eintrag vervollständigen, kommen Fotos, eigene Texte, Startzeitbuchung, Greenfees und Hotelpakete hinzu, und Anfragen gehen direkt an Sie, ohne Provision." })}</p>
+      </div>
+      <div class="gf-claim-cta">
+        <a class="btn btn-primary" href="mailto:info@lovetenerife.eu?subject=Scheda%20golf%20Lovetenerife">{L({ en: "Complete your listing", es: "Completa la ficha", it: "Completa la scheda", de: "Eintrag vervollständigen" })}</a>
+        <a class="lnk" href={url(lang, 'partner')}>{T.nav.partner} →</a>
+      </div>
+    </aside>
+    <p class="verify">{L({ en: "Opening times, green fees and playing requirements (handicap, federation card) change with the season: always check the club website before booking.", es: "Horarios, green fees y condiciones de acceso (hándicap, licencia federativa) cambian con la temporada: compruébalos siempre en la web del club antes de reservar.", it: "Orari, green fee e condizioni di accesso (handicap, tessera federale) cambiano con la stagione: verificali sempre sul sito del circolo prima di prenotare.", de: "Öffnungszeiten, Greenfees und Spielberechtigung (Handicap, Verbandsausweis) ändern sich je nach Saison: vor der Buchung immer auf der Website des Clubs prüfen." })}</p>
+  </div>
+  <Newsletter lang={lang} />
+</Base>

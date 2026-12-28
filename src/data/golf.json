@@ -1,0 +1,178 @@
+[
+ {
+  "slug": "abama-golf-guia-de-isora",
+  "name": "Abama Golf",
+  "town": "Guía de Isora",
+  "group": "oeste",
+  "holes": 18,
+  "layout": {
+   "en": "18 holes by Dave Thomas",
+   "es": "18 hoyos firmados por Dave Thomas",
+   "it": "18 buche firmate da Dave Thomas",
+   "de": "18 Loch von Dave Thomas"
+  },
+  "par": "72",
+  "hotel": true,
+  "site": "https://www.abamagolf.com",
+  "desc": {
+   "en": "A course with thousands of palms and 22 lakes, looking out over the Atlantic and La Gomera, part of The Ritz-Carlton, Abama resort.",
+   "es": "Un recorrido con miles de palmeras y 22 lagos, frente al Atlántico y La Gomera, ligado al resort The Ritz-Carlton, Abama.",
+   "it": "Un percorso con migliaia di palme e 22 laghetti, affacciato sull'Atlantico e su La Gomera, legato al resort The Ritz-Carlton, Abama.",
+   "de": "Ein Platz mit Tausenden Palmen und 22 Seen, mit Blick auf den Atlantik und La Gomera, verbunden mit dem Resort The Ritz-Carlton, Abama."
+  }
+ },
+ {
+  "slug": "golf-costa-adeje",
+  "name": "Golf Costa Adeje",
+  "town": "Adeje",
+  "group": "sur",
+  "holes": 27,
+  "layout": {
+   "en": "18 holes plus the 9-hole Los Lagos",
+   "es": "18 hoyos más los 9 de Los Lagos",
+   "it": "18 buche più le 9 di Los Lagos",
+   "de": "18 Loch plus die 9 Loch von Los Lagos"
+  },
+  "par": "72",
+  "hotel": false,
+  "site": "https://www.golfcostaadeje.com",
+  "desc": {
+   "en": "Designed by Pepe Gancedo on former banana plantations, whose stone walls it preserves, with views of the coast and La Gomera.",
+   "es": "Diseñado por Pepe Gancedo sobre antiguas plantaciones de plátanos, de las que conserva los muros de piedra, con vistas a la costa y a La Gomera.",
+   "it": "Disegnato da Pepe Gancedo su vecchie piantagioni di banane, di cui conserva i muretti in pietra, con vista sulla costa e su La Gomera.",
+   "de": "Von Pepe Gancedo auf alten Bananenplantagen angelegt, deren Steinmauern erhalten sind, mit Blick auf die Küste und La Gomera."
+  }
+ },
+ {
+  "slug": "golf-las-americas",
+  "name": "Golf Las Américas",
+  "town": "Playa de las Américas",
+  "group": "sur",
+  "holes": 18,
+  "layout": {
+   "en": "18 holes with plenty of water hazards",
+   "es": "18 hoyos con muchos obstáculos de agua",
+   "it": "18 buche con molti ostacoli d'acqua",
+   "de": "18 Loch mit vielen Wasserhindernissen"
+  },
+  "par": "72",
+  "hotel": false,
+  "site": "https://www.golflasamericas.com",
+  "desc": {
+   "en": "The course closest to the southern beaches, right by Playa de las Américas, which has hosted Ladies European Tour events.",
+   "es": "El campo más cercano a las playas del sur, junto a Playa de las Américas, que ha acogido torneos del Ladies European Tour.",
+   "it": "Il campo più vicino alle spiagge del sud, a due passi da Playa de las Américas, che ha ospitato tornei del circuito professionistico femminile europeo.",
+   "de": "Der Platz, der den Stränden im Süden am nächsten liegt, gleich bei Playa de las Américas; hier wurden Turniere der Ladies European Tour ausgetragen."
+  }
+ },
+ {
+  "slug": "golf-del-sur-san-miguel-de-abona",
+  "name": "Golf del Sur",
+  "town": "San Miguel de Abona",
+  "group": "sur",
+  "holes": 27,
+  "layout": {
+   "en": "27 holes on three nines",
+   "es": "27 hoyos en tres recorridos de 9",
+   "it": "27 buche su tre percorsi da 9",
+   "de": "27 Loch auf drei 9-Loch-Schleifen"
+  },
+  "par": "72",
+  "hotel": false,
+  "site": "https://golfdelsur.es",
+  "desc": {
+   "en": "Opened in 1987 and designed by Pepe Gancedo, it is known for its black volcanic sand bunkers among palms and cacti.",
+   "es": "Inaugurado en 1987 y diseñado por Pepe Gancedo, es reconocible por sus búnkeres de arena volcánica negra entre palmeras y cactus.",
+   "it": "Aperto nel 1987 e disegnato da Pepe Gancedo, è riconoscibile per i bunker di sabbia vulcanica nera tra palme e cactus.",
+   "de": "1987 eröffnet und von Pepe Gancedo entworfen, erkennbar an den Bunkern aus schwarzem Vulkansand zwischen Palmen und Kakteen."
+  }
+ },
+ {
+  "slug": "amarilla-golf-san-miguel-de-abona",
+  "name": "Amarilla Golf",
+  "town": "San Miguel de Abona",
+  "group": "sur",
+  "holes": 18,
+  "layout": {
+   "en": "18 holes by Donald Steel plus a pitch & putt",
+   "es": "18 hoyos de Donald Steel más un pitch & putt",
+   "it": "18 buche di Donald Steel più un pitch & putt",
+   "de": "18 Loch von Donald Steel plus Pitch & Putt"
+  },
+  "par": "72",
+  "hotel": false,
+  "site": "https://amarillagolf.es",
+  "desc": {
+   "en": "On the Atlantic cliffs with views of Teide: on the par-3 5th you play over the sea.",
+   "es": "Sobre los acantilados del Atlántico con vistas al Teide: en el hoyo 5, un par 3, se juega sobre el mar.",
+   "it": "Sulle scogliere dell'Atlantico con vista sul Teide: alla buca 5, un par 3, si tira sopra il mare.",
+   "de": "Auf den Atlantikklippen mit Blick auf den Teide: An Loch 5, einem Par 3, spielt man über das Meer."
+  }
+ },
+ {
+  "slug": "golf-los-palos-arona",
+  "name": "Golf Los Palos",
+  "town": "Arona",
+  "group": "sur",
+  "holes": 9,
+  "layout": {
+   "en": "9-hole par 3",
+   "es": "9 hoyos par 3",
+   "it": "9 buche par 3",
+   "de": "9 Loch Par 3"
+  },
+  "par": "",
+  "hotel": false,
+  "site": "https://golflospalos.com",
+  "desc": {
+   "en": "A 9-hole par-3 course between Guaza and Las Galletas, good for beginners and for working on the short game.",
+   "es": "Un nueve hoyos par 3 entre Guaza y Las Galletas, ideal para quien empieza y para entrenar el juego corto.",
+   "it": "Un nove buche par 3 tra Guaza e Las Galletas, adatto a chi comincia e a chi vuole allenare il gioco corto.",
+   "de": "Ein 9-Loch-Par-3-Platz zwischen Guaza und Las Galletas, ideal für Einsteiger und fürs kurze Spiel."
+  }
+ },
+ {
+  "slug": "buenavista-golf",
+  "name": "Buenavista Golf",
+  "town": "Buenavista del Norte",
+  "group": "norte",
+  "holes": 18,
+  "layout": {
+   "en": "18 holes by Seve Ballesteros",
+   "es": "18 hoyos firmados por Seve Ballesteros",
+   "it": "18 buche firmate da Seve Ballesteros",
+   "de": "18 Loch von Seve Ballesteros"
+  },
+  "par": "72",
+  "hotel": true,
+  "site": "https://buenavistagolf.es",
+  "desc": {
+   "en": "On the north-west cliffs at the foot of the Teno massif, with some holes right above the ocean. The Meliá Hacienda del Conde hotel is next door.",
+   "es": "Sobre los acantilados del noroeste, al pie del macizo de Teno, con algunos hoyos sobre el océano. Al lado está el hotel Meliá Hacienda del Conde.",
+   "it": "Sulle scogliere del nord-ovest, ai piedi del massiccio del Teno, con alcune buche a picco sull'oceano. Accanto c'è l'hotel Meliá Hacienda del Conde.",
+   "de": "Auf den Klippen im Nordwesten am Fuß des Teno-Massivs, einige Löcher direkt über dem Ozean. Daneben liegt das Hotel Meliá Hacienda del Conde."
+  }
+ },
+ {
+  "slug": "real-club-de-golf-de-tenerife",
+  "name": "Real Club de Golf de Tenerife",
+  "town": "Tacoronte",
+  "group": "norte",
+  "holes": 18,
+  "layout": {
+   "en": "18 holes at about 600 metres",
+   "es": "18 hoyos a unos 600 metros de altitud",
+   "it": "18 buche a circa 600 metri di quota",
+   "de": "18 Loch auf rund 600 Metern Höhe"
+  },
+  "par": "71",
+  "hotel": false,
+  "site": "https://www.rcgt.es",
+  "desc": {
+   "en": "Founded in 1932, it is the island's historic club, at El Peñón above Tacoronte, with views of Teide.",
+   "es": "Fundado en 1932, es el club histórico de la isla, en El Peñón sobre Tacoronte, con vistas al Teide.",
+   "it": "Fondato nel 1932, è il circolo storico dell'isola, a El Peñón sopra Tacoronte, con vista sul Teide.",
+   "de": "1932 gegründet, ist er der historische Club der Insel, in El Peñón über Tacoronte, mit Blick auf den Teide."
+  }
+ }
+]

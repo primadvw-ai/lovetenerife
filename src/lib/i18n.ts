@@ -491,6 +491,12 @@ export const artCat = (c: string, lang: Lang) => ART_CATS[c]?.[lang] ?? c.replac
 
 /** Titoli e descrizioni pensati per i motori di ricerca (pagine elenco e località) */
 export const SEO: Record<string, Record<Lang, { t: string; d: string }>> = {
+  golf: {
+    en: { t: "Golf in Tenerife: every course", d: "The golf courses of Tenerife: Abama, Costa Adeje, Las Américas, Golf del Sur, Amarilla, Los Palos, Buenavista and Real Club de Golf, with holes, layouts and links." },
+    es: { t: "Golf en Tenerife: todos los campos", d: "Los campos de golf de Tenerife: Abama, Costa Adeje, Las Américas, Golf del Sur, Amarilla, Los Palos, Buenavista y Real Club de Golf, con hoyos, recorridos y enlaces." },
+    it: { t: "Golf a Tenerife: tutti i campi", d: "I campi da golf di Tenerife: Abama, Costa Adeje, Las Américas, Golf del Sur, Amarilla, Los Palos, Buenavista e Real Club de Golf, con buche, percorsi e link." },
+    de: { t: "Golf auf Teneriffa: alle Plätze", d: "Die Golfplätze auf Teneriffa: Abama, Costa Adeje, Las Américas, Golf del Sur, Amarilla, Los Palos, Buenavista und Real Club de Golf, mit Löchern, Kursen und Links." },
+  },
   mercati: {
     en: { t: "Christmas markets and markets in Tenerife", d: "The Christmas market on the Alameda del Duque in Santa Cruz from 16 December to 6 January, the Merkarte at the Círculo de Bellas Artes and the farmers’ markets of Tacoronte, La Orotava and Adeje." },
     es: { t: "Mercadillos de Navidad y mercados en Tenerife", d: "El mercadillo navideño de la Alameda del Duque en Santa Cruz del 16 de diciembre al 6 de enero, la Merkarte en el Círculo de Bellas Artes y los mercadillos del agricultor de Tacoronte, La Orotava y Adeje." },
