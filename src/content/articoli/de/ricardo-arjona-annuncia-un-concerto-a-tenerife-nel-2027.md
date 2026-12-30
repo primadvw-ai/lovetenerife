@@ -7,6 +7,7 @@ image: "/img/hero-2.jpg"
 source: "Diario de Avisos"
 sourceUrl: "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWEV6a0wxd0YxMjR1Z3lOeVQ3c1ZScWl5WWRJRWluMmFoOFhYTkt1dklXT3d4c013a1BzdGh2UGhrUE93ZVFkZ3NFZ1pUODZNaVFoeU8tYVZQaTI0ZFFhOFZOMHQxOFdfNDZEeUo3REE2SFAyYVIzSGdXN3ZCLXRRRlAtbE3SAYoBQVVfeXFMUGRkcTVRMFhLSmxVX21iLWtHMVk0VjRNZVlTMjBhMU53aVJ6V0JGNjJpOXdHVjR2eEVzcXJfdXFfSlJqVkYzSmhMTEhqTnNIWjNYUWhQSktIREExM3hHVGdoZ2NkMGdQbFVoQUhHQlJqM3RUZGhDSjI4SUlwRjBIUUFqRGRNdEtGVTJB?oc=5"
 news: true
+draft: true
 ---
 Teneriffa bekommt einen weiteren Höhepunkt im Musikkalender. Im Jahr 2027 findet auf der Insel ein Konzert von Ricardo Arjona statt, der bei spanischsprachigem Publikum sehr beliebt ist.
 
