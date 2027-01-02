@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T16:45:54.727Z",
+  "updated": "2027-01-02T06:36:07.193Z",
   "items": [
     {
       "title": "La primera bebé del año en Canarias nace en Tenerife",
@@ -603,41 +603,97 @@
     }
   ],
   "network": {
-    "updated": "2027-01-01T16:45:56.585Z",
+    "updated": "2027-01-02T06:36:08.777Z",
     "live": 23,
     "items": {
       "en": [
         {
           "p": "lovegarda",
-          "t": "Story time in Bardolino: three Wednesdays for young children at the library",
-          "s": "Read-aloud sessions for little ones return to Villa Carrara Bottagisio on 20 January, 17 February and 17 March 2027. Entry is open and free.",
-          "d": "2027-01-01",
-          "u": "https://lovegarda.eu/en/news/bardolino-tre-mercoledi-di-storie-per-i-piu-piccoli-in-biblioteca/",
+          "t": "Sci-fi meets science: a weekend among sagas and stars in Peschiera",
+          "s": "On 16 and 17 January 2027, the Parc Hotel hosts the fourth Sci-Fi Universe, with talks, workshops and cosplay. Places are limited.",
+          "d": "2027-01-02",
+          "u": "https://lovegarda.eu/en/news/fantascienza-e-scienza-a-peschiera-due-giorni-tra-saghe-e-stelle/",
           "i": "https://lovegarda.eu/img/sp-malcesine.jpg"
         },
         {
-          "p": "loveiseo",
-          "t": "Corte Franca: four villages among vineyards and noble homes",
-          "s": "Just a few kilometres from Lake Iseo, this Franciacorta municipality is made up of four villages, each with its own character.",
-          "d": "2027-01-01",
-          "u": "https://loveiseo.eu/en/news/corte-franca-un-paese-in-quattro-tappe-tra-vigne-e-antiche-dimore/",
-          "i": "https://loveiseo.eu/img/is-franciacorta.jpg"
+          "p": "lovemaggiore",
+          "t": "Arona to get new clinic for patients without a family doctor",
+          "s": "A new clinic is on the way in Arona for people who no longer have a family doctor. Practical details are not yet known.",
+          "d": "2027-01-02",
+          "u": "https://lovemaggiore.eu/en/news/arona-un-nuovo-ambulatorio-per-chi-e-rimasto-senza-medico-di-famiglia/",
+          "i": "https://lovemaggiore.eu/img/loc-arona.jpg"
         },
         {
           "p": "loveportofino",
-          "t": "Rapallo's seafront fills up to the sound of DJ Rambo",
-          "s": "Hundreds of people gathered on the Rapallo seafront for music by DJ Rambo.",
-          "d": "2027-01-01",
-          "u": "https://loveportofino.eu/en/news/musica-sul-mare-a-rapallo-il-lungomare-si-riempie-con-dj-rambo/",
+          "t": "Rapallo to lose its local addiction support office",
+          "s": "The Asl health authority is closing the Rapallo branch of its addiction service. The timing, reasons and alternatives are still unclear.",
+          "d": "2027-01-02",
+          "u": "https://loveportofino.eu/en/news/rapallo-stop-alla-sede-asl-che-segue-le-dipendenze/",
           "i": "https://loveportofino.eu/img/loc-rapallo.jpg"
         },
         {
           "p": "lovesanremo",
-          "t": "New Year's Eve in Bordighera: a packed square welcomes 2027",
-          "s": "More than two thousand people saw in the new year outdoors with music, dancing and a laser show.",
+          "t": "Sanremo Casino reaches 60 million euros as visitor numbers rise",
+          "s": "Sanremo's gaming house has taken in 60 million euros. More people are walking through its doors too.",
+          "d": "2027-01-02",
+          "u": "https://lovesanremo.eu/en/news/sanremo-il-casino-a-quota-60-milioni-e-con-piu-visitatori/",
+          "i": "https://lovesanremo.eu/img/loc-sanremo.jpg"
+        },
+        {
+          "p": "lovelignano",
+          "t": "Young European athletes and Lignano Sabbiadoro: eyes on 2027",
+          "s": "The seaside resort of Lignano Sabbiadoro is linked to the 2027 European Youth Olympic Festival. Programme details are not yet available to us.",
+          "d": "2027-01-02",
+          "u": "https://lovelignano.eu/en/news/lignano-sabbiadoro-e-il-festival-olimpico-giovanile-europeo-appuntamen/",
+          "i": "https://lovelignano.eu/img/loc-sabbiadoro.jpg"
+        },
+        {
+          "p": "lovesalento",
+          "t": "A new Lecce website sheds light on Salento's unseen lives",
+          "s": "Migrantes Lecce has a new website that aims to give a voice to people who often go unnoticed.",
+          "d": "2027-01-02",
+          "u": "https://lovesalento.eu/en/news/migrantes-lecce-va-online-per-raccontare-chi-resta-ai-margini-dello-sg/",
+          "i": "https://lovesalento.eu/img/loc-lecce.jpg"
+        },
+        {
+          "p": "lovecortina",
+          "t": "Mountain running around Cortina: Delicious Trail Dolomiti in 2027",
+          "s": "Trail running takes the spotlight around Cortina d'Ampezzo with Delicious Trail Dolomiti 2027. Here is what to check before planning your trip.",
+          "d": "2027-01-02",
+          "u": "https://lovecortina.eu/en/news/correre-sui-sentieri-di-cortina-nel-2027-c-e-il-delicious-trail-dolomi/",
+          "i": "https://lovecortina.eu/img/loc-cortina.jpg"
+        },
+        {
+          "p": "lovecourmayeur",
+          "t": "Mont Blanc area faces high avalanche danger on Saturday 2 January",
+          "s": "Heavy snow is raising the risk across the Aosta Valley, with level 4 in the Mont Blanc valleys. Take great care away from the pistes.",
+          "d": "2027-01-02",
+          "u": "https://lovecourmayeur.eu/en/news/monte-bianco-sabato-2-gennaio-pericolo-valanghe-forte/",
+          "i": "https://lovecourmayeur.eu/img/loc-courmayeur.jpg"
+        },
+        {
+          "p": "loveformentera",
+          "t": "Verses against revenge: the voice of a Formentera farmer",
+          "s": "A farmer from the island turned to verse to describe the terror of the repression, and asked for no vengeance.",
+          "d": "2027-01-02",
+          "u": "https://loveformentera.eu/news/versi-contro-la-vendetta-la-voce-di-un-contadino-di-formentera/",
+          "i": "https://loveformentera.eu/img/hero-1.jpg"
+        },
+        {
+          "p": "loveiseo",
+          "t": "\"Metti in salvo l'autore\" returns to Iseo's Castello Oldofredi",
+          "s": "The initiative called \"Metti in salvo l'autore\" (roughly \"Save the author\") is back at Castello Oldofredi in Iseo. Dates and programme are not yet known.",
           "d": "2027-01-01",
-          "u": "https://lovesanremo.eu/en/news/capodanno-a-bordighera-piazza-gremita-per-l-arrivo-del-2027/",
-          "i": "https://lovesanremo.eu/img/loc-bordighera.jpg"
+          "u": "https://loveiseo.eu/en/news/iseo-metti-in-salvo-l-autore-si-ripresenta-al-castello-oldofredi/",
+          "i": "https://loveiseo.eu/img/is-iseo.jpg"
+        },
+        {
+          "p": "lovecomo",
+          "t": "A free afternoon at the opera: young voices compete in Como on 6 January",
+          "s": "The final of the AsLiCo singing competition at Teatro Sociale is open to the public on 6 January 2027 at 3.30 pm. Entry is free, but booking is required.",
+          "d": "2027-01-01",
+          "u": "https://lovecomo.eu/en/news/epifania-all-opera-a-como-la-finale-delle-giovani-voci-e-gratuita/",
+          "i": "https://lovecomo.eu/img/co-como.jpg"
         },
         {
           "p": "lovericcione",
@@ -656,12 +712,156 @@
           "i": "https://lovejesolo.eu/img/loc-lido.jpg"
         },
         {
-          "p": "lovelignano",
-          "t": "Lignano pays tribute to Vanoni and Paoli",
-          "s": "A tribute in Lignano called Senza fine is dedicated to Italian music stars Ornella Vanoni and Gino Paoli.",
+          "p": "loveamalfi",
+          "t": "Ravello welcomes 2027 with music at Villa Rufolo",
+          "s": "Villa Rufolo hosts the New Year's concert on the evening of 1 January 2027. It is a chance to start the year with music in Ravello.",
           "d": "2027-01-01",
-          "u": "https://lovelignano.eu/en/news/lignano-rende-omaggio-a-vanoni-e-paoli/",
+          "u": "https://loveamalfi.eu/en/news/ravello-apre-il-2027-in-musica-a-villa-rufolo/",
+          "i": "https://loveamalfi.eu/img/loc-ravello.jpg"
+        },
+        {
+          "p": "lovecapri",
+          "t": "Capri looks to 2027 as spring and September grow in appeal",
+          "s": "May, June and September are increasingly in demand. The island's high season is changing.",
+          "d": "2027-01-01",
+          "u": "https://lovecapri.eu/en/news/capri-verso-il-2027-cresce-la-voglia-di-primavera-e-di-settembre/",
+          "i": "https://lovecapri.eu/img/loc-capri.jpg"
+        },
+        {
+          "p": "lovesmeralda",
+          "t": "Porto Cervo ranks among Europe's ten sunniest spots",
+          "s": "The well known Costa Smeralda village in Sardinia is the only Italian destination in a European top ten for sunshine.",
+          "d": "2027-01-01",
+          "u": "https://lovesmeralda.eu/en/news/porto-cervo-tra-le-dieci-mete-piu-assolate-d-europa/",
+          "i": "https://lovesmeralda.eu/img/loc-portocervo.jpg"
+        },
+        {
+          "p": "lovecampiglio",
+          "t": "Alpen Suite Hotel deposits: consumer group Codici steps in over refunds",
+          "s": "Italian consumer association Codici is taking action on the return of deposits linked to the Alpen Suite Hotel in Madonna di Campiglio.",
+          "d": "2027-01-01",
+          "u": "https://lovecampiglio.eu/en/news/caparre-all-alpen-suite-hotel-l-associazione-codici-si-muove-per-i-rim/",
+          "i": "https://lovecampiglio.eu/img/loc-campiglio.jpg"
+        },
+        {
+          "p": "loveforte",
+          "t": "Beyond the algorithm: final days to discover Stefano Russo in Pietrasanta",
+          "s": "Time is running out in Pietrasanta to see the art of Stefano Russo, which invites visitors to look beyond algorithms.",
+          "d": "2026-12-31",
+          "u": "https://loveforte.eu/en/news/pietrasanta-ultima-occasione-per-stefano-russo-e-la-sua-arte-oltre-gli/",
+          "i": "https://loveforte.eu/img/loc-pietrasanta.jpg"
+        },
+        {
+          "p": "lovelivigno",
+          "t": "Skiing after the Games: an Olympic-flavoured break in Livigno and Bormio",
+          "s": "One year on from Milano Cortina 2026, the Olympic slopes of Livigno and Bormio are in focus as a choice for a ski week.",
+          "d": "2026-12-31",
+          "u": "https://lovelivigno.eu/en/news/sciare-a-livigno-e-bormio-dopo-i-giochi-l-idea-di-una-vacanza-olimpica/",
+          "i": "https://lovelivigno.eu/img/loc-livigno.jpg"
+        },
+        {
+          "p": "lovecervinia",
+          "t": "Snowy start to the year in Valtournenche: yellow alert on New Year's Day",
+          "s": "Heavy snow at mid altitudes and strong winds are expected on Friday 1 January. The avalanche risk will also reach the yellow level in the afternoon.",
+          "d": "2026-12-31",
+          "u": "https://lovecervinia.eu/en/news/capodanno-con-neve-in-valtournenche-venerdi-allerta-gialla-attenzione/",
+          "i": "https://lovecervinia.eu/img/loc-valtournenche.jpg"
+        },
+        {
+          "p": "lovemykonos",
+          "t": "Accor and Myconian Collection: a new chapter for the first five-star hotel on Mykonos",
+          "s": "A new deal between international hotel group Accor and Myconian Collection concerns the island's first five-star hotel, which is set for a transformation.",
+          "d": "2026-12-31",
+          "u": "https://lovemykonos.eu/news/accor-e-myconian-collection-nuova-fase-per-il-primo-cinque-stelle-di-m/",
+          "i": "https://lovemykonos.eu/img/hero-1.jpg"
+        },
+        {
+          "p": "lovesantorini",
+          "t": "Free entry to museums and ancient sites on Sunday 3 January",
+          "s": "On the first Sunday of 2027, museums, monuments and archaeological sites run by the Greek Ministry of Culture can be visited free of charge.",
+          "d": "2026-12-31",
+          "u": "https://lovesantorini.eu/news/domenica-3-gennaio-musei-e-siti-archeologici-a-ingresso-gratuito/",
+          "i": "https://lovesantorini.eu/img/hero-1.jpg"
+        },
+        {
+          "p": "lovetaormina",
+          "t": "A Christmas cake marks a fresh start for Da Nino in Letojanni",
+          "s": "After Cyclone Harry, local business Da Nino links its recovery to a panettone and thanks those who stood by it.",
+          "d": "2026-12-30",
+          "u": "https://lovetaormina.eu/en/news/a-letojanni-un-dolce-di-natale-per-ripartire-il-grazie-di-da-nino/",
+          "i": "https://lovetaormina.eu/img/hero-2.jpg"
+        },
+        {
+          "p": "lovegarda",
+          "t": "Tremosine: weekday delays ahead on the road to Tignale",
+          "s": "From 11 January to 26 February 2027, Provincial Road 38 will have alternating one-way traffic on weekdays, with possible stops of up to 15 minutes.",
+          "d": "2027-01-02",
+          "u": "https://lovegarda.eu/en/news/tremosine-sette-settimane-di-semafori-e-movieri-sulla-strada-per-tigna/",
+          "i": "https://lovegarda.eu/img/hero-1.jpg"
+        },
+        {
+          "p": "loveportofino",
+          "t": "New Year's fun for children: face painting at Villa Devoto in Rapallo",
+          "s": "Villa Devoto in Rapallo is hosting a free New Year's party with face painting for children and their families.",
+          "d": "2027-01-02",
+          "u": "https://loveportofino.eu/en/news/rapallo-a-capodanno-i-bambini-si-colorano-il-viso-a-villa-devoto/",
+          "i": "https://loveportofino.eu/img/loc-rapallo.jpg"
+        },
+        {
+          "p": "lovesanremo",
+          "t": "Ventimiglia welcomes 2027 as 123 swimmers plunge in at Le Calandre",
+          "s": "The new year began with a winter dip at Le Calandre beach. Nico Martinetto is once again the Golden Walrus.",
+          "d": "2027-01-02",
+          "u": "https://lovesanremo.eu/en/news/capodanno-in-acqua-a-ventimiglia-alle-calandre-si-tuffano-in-123/",
+          "i": "https://lovesanremo.eu/img/loc-ventimiglia.jpg"
+        },
+        {
+          "p": "lovelignano",
+          "t": "Gospel voices to mark Epiphany at Lignano's Duomo",
+          "s": "The Harmony Gospel Singers will perform in Lignano's main church on Wednesday 6 January 2027.",
+          "d": "2027-01-02",
+          "u": "https://lovelignano.eu/en/news/epifania-in-musica-il-gospel-risuona-nel-duomo-di-lignano/",
           "i": "https://lovelignano.eu/img/loc-sabbiadoro.jpg"
+        },
+        {
+          "p": "lovecourmayeur",
+          "t": "Exceptional snowfall hits Aosta Valley, with disruption in Courmayeur and La Thuile",
+          "s": "2027 has opened with an unusual amount of snow. The city of Aosta is buried, and two well-known mountain resorts are also facing serious difficulties.",
+          "d": "2027-01-02",
+          "u": "https://lovecourmayeur.eu/en/news/neve-eccezionale-in-valle-d-aosta-disagi-a-courmayeur-e-la-thuile/",
+          "i": "https://lovecourmayeur.eu/img/loc-courmayeur.jpg"
+        },
+        {
+          "p": "loveiseo",
+          "t": "Corte Franca: four villages among vineyards and noble homes",
+          "s": "Just a few kilometres from Lake Iseo, this Franciacorta municipality is made up of four villages, each with its own character.",
+          "d": "2027-01-01",
+          "u": "https://loveiseo.eu/en/news/corte-franca-un-paese-in-quattro-tappe-tra-vigne-e-antiche-dimore/",
+          "i": "https://loveiseo.eu/img/is-franciacorta.jpg"
+        },
+        {
+          "p": "lovecomo",
+          "t": "An acoustic evening by the lake with Mario Venuti in Cernobbio",
+          "s": "On Saturday 2 January, from 9 to 11 pm, the Sicilian singer-songwriter plays at Villa d'Este on the closing night of the Jazz Nights. Booking is required.",
+          "d": "2027-01-01",
+          "u": "https://lovecomo.eu/en/news/cernobbio-una-serata-acustica-sul-lago-con-mario-venuti/",
+          "i": "https://lovecomo.eu/img/co-cernobbio.jpg"
+        },
+        {
+          "p": "lovericcione",
+          "t": "Riccione dances into 2027 by the sea, with Fred De Palma due in August",
+          "s": "Music, confetti and fireworks over the sea marked New Year's Eve in Riccione. A free concert has been announced for 14 August in Piazzale Roma.",
+          "d": "2027-01-01",
+          "u": "https://lovericcione.eu/en/news/riccione-entra-nel-2027-ballando-sul-lungomare-e-a-ferragosto-arriva-f/",
+          "i": "https://lovericcione.eu/img/hero-2.jpg"
+        },
+        {
+          "p": "lovejesolo",
+          "t": "Extra festive days in Jesolo: the Christmas Village stays open until 10 January",
+          "s": "The Christmas Village is extending its opening. You can visit until 10 January, even after New Year and Epiphany.",
+          "d": "2027-01-01",
+          "u": "https://lovejesolo.eu/en/news/jesolo-piu-giorni-per-visitare-il-villaggio-di-natale-si-va-avanti-fin/",
+          "i": "https://lovejesolo.eu/img/loc-lido.jpg"
         },
         {
           "p": "loveamalfi",
@@ -673,10 +873,10 @@
         },
         {
           "p": "lovecapri",
-          "t": "Capri looks to 2027 as spring and September grow in appeal",
-          "s": "May, June and September are increasingly in demand. The island's high season is changing.",
+          "t": "Izzo and Tognazzi at Capri Hollywood: how on-set kisses made them inseparable",
+          "s": "At Capri Hollywood, Simona Izzo and Ricky Tognazzi look back on the 23 screen kisses after which they became inseparable.",
           "d": "2027-01-01",
-          "u": "https://lovecapri.eu/en/news/capri-verso-il-2027-cresce-la-voglia-di-primavera-e-di-settembre/",
+          "u": "https://lovecapri.eu/en/news/izzo-e-tognazzi-a-capri-hollywood-un-legame-nato-tra-i-baci-sul-set/",
           "i": "https://lovecapri.eu/img/loc-capri.jpg"
         },
         {
@@ -689,11 +889,11 @@
         },
         {
           "p": "lovesmeralda",
-          "t": "Porto Cervo ranks among Europe's ten sunniest spots",
-          "s": "The well known Costa Smeralda village in Sardinia is the only Italian destination in a European top ten for sunshine.",
+          "t": "New Year in La Maddalena: welcoming 2027 with MadQueen",
+          "s": "Piazza Umberto I in La Maddalena is the setting for New Year celebrations featuring MadQueen.",
           "d": "2027-01-01",
-          "u": "https://lovesmeralda.eu/en/news/porto-cervo-tra-le-dieci-mete-piu-assolate-d-europa/",
-          "i": "https://lovesmeralda.eu/img/loc-portocervo.jpg"
+          "u": "https://lovesmeralda.eu/en/news/capodanno-a-la-maddalena-il-2027-in-piazza-con-i-madqueen/",
+          "i": "https://lovesmeralda.eu/img/loc-maddalena.jpg"
         },
         {
           "p": "lovecortina",
@@ -702,22 +902,6 @@
           "d": "2027-01-01",
           "u": "https://lovecortina.eu/en/news/tre-cime-sulla-grande-di-lavaredo-spunta-il-nome-kolibris/",
           "i": "https://lovecortina.eu/img/loc-misurina.jpg"
-        },
-        {
-          "p": "lovecampiglio",
-          "t": "Alpen Suite Hotel deposits: consumer group Codici steps in over refunds",
-          "s": "Italian consumer association Codici is taking action on the return of deposits linked to the Alpen Suite Hotel in Madonna di Campiglio.",
-          "d": "2027-01-01",
-          "u": "https://lovecampiglio.eu/en/news/caparre-all-alpen-suite-hotel-l-associazione-codici-si-muove-per-i-rim/",
-          "i": "https://lovecampiglio.eu/img/loc-campiglio.jpg"
-        },
-        {
-          "p": "lovecourmayeur",
-          "t": "New rockfall protection on the A5 motorway towards Mont Blanc",
-          "s": "A new rockfall barrier has been installed on the motorway between Aosta and the Mont Blanc Tunnel.",
-          "d": "2027-01-01",
-          "u": "https://lovecourmayeur.eu/en/news/a5-verso-il-monte-bianco-arriva-una-nuova-protezione-contro-la-caduta/",
-          "i": "https://lovecourmayeur.eu/img/loc-bianco.jpg"
         },
         {
           "p": "loveformentera",
@@ -728,14 +912,6 @@
           "i": "https://loveformentera.eu/img/hero-3.jpg"
         },
         {
-          "p": "lovecomo",
-          "t": "Driving between Lake Como and Switzerland: toll discount and vignette rules for early 2027",
-          "s": "Half-price tolls for frequent users of the Como and Varese ring roads continue until 31 March 2027. The 2026 Swiss motorway vignette remains valid throughout January.",
-          "d": "2026-12-31",
-          "u": "https://lovecomo.eu/en/news/tra-como-e-la-svizzera-in-auto-sconto-in-tangenziale-e-vignetta-cosa-s/",
-          "i": "https://lovecomo.eu/img/co-como.jpg"
-        },
-        {
           "p": "lovemaggiore",
           "t": "New Year's Eve outdoors: Arona and Orta celebrate in the square",
           "s": "Live music, DJ sets and a midnight toast: from Lake Orta to Arona on Lake Maggiore, the last night of the year moves into the open air.",
@@ -745,221 +921,101 @@
         },
         {
           "p": "loveforte",
-          "t": "Beyond the algorithm: final days to discover Stefano Russo in Pietrasanta",
-          "s": "Time is running out in Pietrasanta to see the art of Stefano Russo, which invites visitors to look beyond algorithms.",
-          "d": "2026-12-31",
-          "u": "https://loveforte.eu/en/news/pietrasanta-ultima-occasione-per-stefano-russo-e-la-sua-arte-oltre-gli/",
-          "i": "https://loveforte.eu/img/loc-pietrasanta.jpg"
-        },
-        {
-          "p": "lovelivigno",
-          "t": "Skiing after the Games: an Olympic-flavoured break in Livigno and Bormio",
-          "s": "One year on from Milano Cortina 2026, the Olympic slopes of Livigno and Bormio are in focus as a choice for a ski week.",
-          "d": "2026-12-31",
-          "u": "https://lovelivigno.eu/en/news/sciare-a-livigno-e-bormio-dopo-i-giochi-l-idea-di-una-vacanza-olimpica/",
-          "i": "https://lovelivigno.eu/img/loc-livigno.jpg"
-        },
-        {
-          "p": "lovecervinia",
-          "t": "Snowy start to the year in Valtournenche: yellow alert on New Year's Day",
-          "s": "Heavy snow at mid altitudes and strong winds are expected on Friday 1 January. The avalanche risk will also reach the yellow level in the afternoon.",
-          "d": "2026-12-31",
-          "u": "https://lovecervinia.eu/en/news/capodanno-con-neve-in-valtournenche-venerdi-allerta-gialla-attenzione/",
-          "i": "https://lovecervinia.eu/img/loc-valtournenche.jpg"
-        },
-        {
-          "p": "lovemykonos",
-          "t": "Accor and Myconian Collection: a new chapter for the first five-star hotel on Mykonos",
-          "s": "A new deal between international hotel group Accor and Myconian Collection concerns the island's first five-star hotel, which is set for a transformation.",
-          "d": "2026-12-31",
-          "u": "https://lovemykonos.eu/news/accor-e-myconian-collection-nuova-fase-per-il-primo-cinque-stelle-di-m/",
-          "i": "https://lovemykonos.eu/img/hero-1.jpg"
-        },
-        {
-          "p": "lovesantorini",
-          "t": "Free entry to museums and ancient sites on Sunday 3 January",
-          "s": "On the first Sunday of 2027, museums, monuments and archaeological sites run by the Greek Ministry of Culture can be visited free of charge.",
-          "d": "2026-12-31",
-          "u": "https://lovesantorini.eu/news/domenica-3-gennaio-musei-e-siti-archeologici-a-ingresso-gratuito/",
-          "i": "https://lovesantorini.eu/img/hero-1.jpg"
-        },
-        {
-          "p": "lovetaormina",
-          "t": "A Christmas cake marks a fresh start for Da Nino in Letojanni",
-          "s": "After Cyclone Harry, local business Da Nino links its recovery to a panettone and thanks those who stood by it.",
-          "d": "2026-12-30",
-          "u": "https://lovetaormina.eu/en/news/a-letojanni-un-dolce-di-natale-per-ripartire-il-grazie-di-da-nino/",
-          "i": "https://lovetaormina.eu/img/hero-2.jpg"
-        },
-        {
-          "p": "lovegarda",
-          "t": "Bardolino rewards academic merit with new study grants",
-          "s": "The town of Bardolino on Lake Garda is offering study grants for the 2025/2026 school and academic year. Applications are due by Friday 15 January 2027.",
-          "d": "2027-01-01",
-          "u": "https://lovegarda.eu/en/news/bardolino-premia-il-merito-scolastico-aperto-il-bando-per-le-borse-di/",
-          "i": "https://lovegarda.eu/img/hero-2.jpg"
-        },
-        {
-          "p": "loveportofino",
-          "t": "Portofino welcomes the New Year with Coro Mani Bianche and Sofia Liguori",
-          "s": "A New Year's concert is on the programme in Portofino, featuring the Coro Mani Bianche choir and Sofia Liguori.",
-          "d": "2027-01-01",
-          "u": "https://loveportofino.eu/en/news/portofino-musica-di-capodanno-con-il-coro-mani-bianche-e-sofia-liguori/",
-          "i": "https://loveportofino.eu/img/hero-1.jpg"
-        },
-        {
-          "p": "lovericcione",
-          "t": "Riccione dances into 2027 by the sea, with Fred De Palma due in August",
-          "s": "Music, confetti and fireworks over the sea marked New Year's Eve in Riccione. A free concert has been announced for 14 August in Piazzale Roma.",
-          "d": "2027-01-01",
-          "u": "https://lovericcione.eu/en/news/riccione-entra-nel-2027-ballando-sul-lungomare-e-a-ferragosto-arriva-f/",
-          "i": "https://lovericcione.eu/img/hero-2.jpg"
-        },
-        {
-          "p": "lovejesolo",
-          "t": "Extra festive days in Jesolo: the Christmas Village stays open until 10 January",
-          "s": "The Christmas Village is extending its opening. You can visit until 10 January, even after New Year and Epiphany.",
-          "d": "2027-01-01",
-          "u": "https://lovejesolo.eu/en/news/jesolo-piu-giorni-per-visitare-il-villaggio-di-natale-si-va-avanti-fin/",
-          "i": "https://lovejesolo.eu/img/loc-lido.jpg"
-        },
-        {
-          "p": "lovelignano",
-          "t": "Sea for everyone in Lignano: Sea4All passes the 10,000 mark",
-          "s": "The initiative built around a sea open to all has recorded more than 10,000 person-days since 1987.",
-          "d": "2027-01-01",
-          "u": "https://lovelignano.eu/en/news/sea4all-a-lignano-superata-quota-10-000-nel-conto-iniziato-nel-1987/",
-          "i": "https://lovelignano.eu/img/loc-sabbiadoro.jpg"
-        },
-        {
-          "p": "loveamalfi",
-          "t": "New Year's Eve in Nocelle: the Canto del Corriere takes over the square",
-          "s": "Nocelle, a hamlet of Positano, marks New Year's Eve outdoors in its square, with a song known as the Canto del Corriere at the heart of it.",
-          "d": "2027-01-01",
-          "u": "https://loveamalfi.eu/en/news/nocelle-saluta-l-anno-in-piazza-con-il-canto-del-corriere/",
-          "i": "https://loveamalfi.eu/img/hero-2.jpg"
-        },
-        {
-          "p": "lovecapri",
-          "t": "Izzo and Tognazzi at Capri Hollywood: how on-set kisses made them inseparable",
-          "s": "At Capri Hollywood, Simona Izzo and Ricky Tognazzi look back on the 23 screen kisses after which they became inseparable.",
-          "d": "2027-01-01",
-          "u": "https://lovecapri.eu/en/news/izzo-e-tognazzi-a-capri-hollywood-un-legame-nato-tra-i-baci-sul-set/",
-          "i": "https://lovecapri.eu/img/loc-capri.jpg"
-        },
-        {
-          "p": "lovesalento",
-          "t": "A baby boy opens 2027 in Scorrano",
-          "s": "Salento's first baby of the year is a boy, born in Scorrano at 12:01 am.",
-          "d": "2027-01-01",
-          "u": "https://lovesalento.eu/en/news/scorrano-da-il-benvenuto-al-2027-con-un-bambino/",
-          "i": "https://lovesalento.eu/img/hero-4.jpg"
-        },
-        {
-          "p": "lovesmeralda",
-          "t": "New Year in La Maddalena: welcoming 2027 with MadQueen",
-          "s": "Piazza Umberto I in La Maddalena is the setting for New Year celebrations featuring MadQueen.",
-          "d": "2027-01-01",
-          "u": "https://lovesmeralda.eu/en/news/capodanno-a-la-maddalena-il-2027-in-piazza-con-i-madqueen/",
-          "i": "https://lovesmeralda.eu/img/loc-maddalena.jpg"
-        },
-        {
-          "p": "lovecortina",
-          "t": "Icy ground and cars everywhere: parking in Cortina turns tricky on Via dello Stadio",
-          "s": "Parking is falling short over the holidays. Cars are getting stuck on ice on Via dello Stadio, while local buses and ski buses remain underused.",
-          "d": "2027-01-01",
-          "u": "https://lovecortina.eu/en/news/cortina-ghiaccio-e-auto-ovunque-in-via-dello-stadio-la-sosta-diventa-u/",
-          "i": "https://lovecortina.eu/img/loc-cortina.jpg"
-        },
-        {
-          "p": "lovecourmayeur",
-          "t": "KebAlps: kebab meets Fontina cheese in La Thuile",
-          "s": "Two young brothers are behind KebAlps, an idea in La Thuile that pairs kebab with the Aosta Valley's best known cheese.",
-          "d": "2027-01-01",
-          "u": "https://lovecourmayeur.eu/en/news/kebalps-a-la-thuile-il-kebab-parla-valdostano-con-la-fontina/",
-          "i": "https://lovecourmayeur.eu/img/loc-pre.jpg"
-        },
-        {
-          "p": "loveformentera",
-          "t": "Rough seas to start the year: yellow warning for Formentera until Sunday",
-          "s": "Waves of two to three metres and wind: the warning covers Formentera and Ibiza from Friday 1 to Sunday 3 January 2027.",
-          "d": "2027-01-01",
-          "u": "https://loveformentera.eu/news/mare-mosso-a-inizio-anno-allerta-gialla-a-formentera-fino-a-domenica/",
-          "i": "https://loveformentera.eu/img/hero-2.jpg"
-        },
-        {
-          "p": "loveiseo",
-          "t": "Val Palot reconnected as Pisogne's mountain road reopens after rockfall",
-          "s": "The Mora road in Pisogne, the main link to Val Palot, Fraine and Sonvico, is open again. The work cost 1.8 million euros.",
-          "d": "2026-12-31",
-          "u": "https://loveiseo.eu/en/news/val-palot-si-torna-a-salire-da-mora-finito-l-isolamento-dopo-la-frana/",
-          "i": "https://loveiseo.eu/img/is-lovere.jpg"
-        },
-        {
-          "p": "lovecomo",
-          "t": "New Year's Day in Argegno: a village turns into a living nativity",
-          "s": "On 1 January the old centre of Argegno hosts \"I Capell\", a costumed living nativity with scenes from the birth and life of Jesus.",
-          "d": "2026-12-31",
-          "u": "https://lovecomo.eu/en/news/capodanno-ad-argegno-il-borgo-diventa-un-presepe-vivente/",
-          "i": "https://lovecomo.eu/img/co-villa.jpg"
-        },
-        {
-          "p": "lovemaggiore",
-          "t": "Voci e Luci: evening cruises, road trains and theatrical tours on two lakes",
-          "s": "The \"Voci e Luci\" (Voices and Lights) programme brings evening boat trips, little tourist trains and dramatised tours to Lake Maggiore and Lake Orta.",
-          "d": "2026-12-31",
-          "u": "https://lovemaggiore.eu/en/news/voci-e-luci-sui-laghi-maggiore-e-d-orta-esperienze-in-battello-in-tren/",
-          "i": "https://lovemaggiore.eu/img/hero-2.jpg"
-        },
-        {
-          "p": "loveforte",
           "t": "Sculpture meets storytelling as Fabrizio Guidi shows in Forte dei Marmi",
           "s": "The Museo Ugo Guidi is welcoming works by Fabrizio Guidi under the title \"Sculture narrate\", or \"Narrated Sculptures\".",
           "d": "2026-12-31",
           "u": "https://loveforte.eu/en/news/fabrizio-guidi-porta-le-sue-sculture-narrate-a-forte-dei-marmi/",
           "i": "https://loveforte.eu/img/loc-forte.jpg"
-        },
-        {
-          "p": "lovesanremo",
-          "t": "Seeing in the New Year in Bussana: church celebrations planned",
-          "s": "Bussana, part of Sanremo, is marking the end of the year and the feast of Mary, Mother of God, with religious celebrations.",
-          "d": "2026-12-31",
-          "u": "https://lovesanremo.eu/en/news/capodanno-di-fede-a-bussana-in-programma-le-celebrazioni-religiose/",
-          "i": "https://lovesanremo.eu/img/loc-sanremo.jpg"
         }
       ],
       "es": [
         {
           "p": "lovegarda",
-          "t": "Story time in Bardolino: three Wednesdays for young children at the library",
-          "s": "Read-aloud sessions for little ones return to Villa Carrara Bottagisio on 20 January, 17 February and 17 March 2027. Entry is open and free.",
-          "d": "2027-01-01",
-          "u": "https://lovegarda.eu/en/news/bardolino-tre-mercoledi-di-storie-per-i-piu-piccoli-in-biblioteca/",
+          "t": "Sci-fi meets science: a weekend among sagas and stars in Peschiera",
+          "s": "On 16 and 17 January 2027, the Parc Hotel hosts the fourth Sci-Fi Universe, with talks, workshops and cosplay. Places are limited.",
+          "d": "2027-01-02",
+          "u": "https://lovegarda.eu/en/news/fantascienza-e-scienza-a-peschiera-due-giorni-tra-saghe-e-stelle/",
           "i": "https://lovegarda.eu/img/sp-malcesine.jpg"
         },
         {
-          "p": "loveiseo",
-          "t": "Corte Franca: four villages among vineyards and noble homes",
-          "s": "Just a few kilometres from Lake Iseo, this Franciacorta municipality is made up of four villages, each with its own character.",
-          "d": "2027-01-01",
-          "u": "https://loveiseo.eu/en/news/corte-franca-un-paese-in-quattro-tappe-tra-vigne-e-antiche-dimore/",
-          "i": "https://loveiseo.eu/img/is-franciacorta.jpg"
+          "p": "lovemaggiore",
+          "t": "Arona to get new clinic for patients without a family doctor",
+          "s": "A new clinic is on the way in Arona for people who no longer have a family doctor. Practical details are not yet known.",
+          "d": "2027-01-02",
+          "u": "https://lovemaggiore.eu/en/news/arona-un-nuovo-ambulatorio-per-chi-e-rimasto-senza-medico-di-famiglia/",
+          "i": "https://lovemaggiore.eu/img/loc-arona.jpg"
         },
         {
           "p": "loveportofino",
-          "t": "Rapallo's seafront fills up to the sound of DJ Rambo",
-          "s": "Hundreds of people gathered on the Rapallo seafront for music by DJ Rambo.",
-          "d": "2027-01-01",
-          "u": "https://loveportofino.eu/en/news/musica-sul-mare-a-rapallo-il-lungomare-si-riempie-con-dj-rambo/",
+          "t": "Rapallo to lose its local addiction support office",
+          "s": "The Asl health authority is closing the Rapallo branch of its addiction service. The timing, reasons and alternatives are still unclear.",
+          "d": "2027-01-02",
+          "u": "https://loveportofino.eu/en/news/rapallo-stop-alla-sede-asl-che-segue-le-dipendenze/",
           "i": "https://loveportofino.eu/img/loc-rapallo.jpg"
         },
         {
           "p": "lovesanremo",
-          "t": "New Year's Eve in Bordighera: a packed square welcomes 2027",
-          "s": "More than two thousand people saw in the new year outdoors with music, dancing and a laser show.",
+          "t": "Sanremo Casino reaches 60 million euros as visitor numbers rise",
+          "s": "Sanremo's gaming house has taken in 60 million euros. More people are walking through its doors too.",
+          "d": "2027-01-02",
+          "u": "https://lovesanremo.eu/en/news/sanremo-il-casino-a-quota-60-milioni-e-con-piu-visitatori/",
+          "i": "https://lovesanremo.eu/img/loc-sanremo.jpg"
+        },
+        {
+          "p": "lovelignano",
+          "t": "Young European athletes and Lignano Sabbiadoro: eyes on 2027",
+          "s": "The seaside resort of Lignano Sabbiadoro is linked to the 2027 European Youth Olympic Festival. Programme details are not yet available to us.",
+          "d": "2027-01-02",
+          "u": "https://lovelignano.eu/en/news/lignano-sabbiadoro-e-il-festival-olimpico-giovanile-europeo-appuntamen/",
+          "i": "https://lovelignano.eu/img/loc-sabbiadoro.jpg"
+        },
+        {
+          "p": "lovesalento",
+          "t": "A new Lecce website sheds light on Salento's unseen lives",
+          "s": "Migrantes Lecce has a new website that aims to give a voice to people who often go unnoticed.",
+          "d": "2027-01-02",
+          "u": "https://lovesalento.eu/en/news/migrantes-lecce-va-online-per-raccontare-chi-resta-ai-margini-dello-sg/",
+          "i": "https://lovesalento.eu/img/loc-lecce.jpg"
+        },
+        {
+          "p": "lovecortina",
+          "t": "Mountain running around Cortina: Delicious Trail Dolomiti in 2027",
+          "s": "Trail running takes the spotlight around Cortina d'Ampezzo with Delicious Trail Dolomiti 2027. Here is what to check before planning your trip.",
+          "d": "2027-01-02",
+          "u": "https://lovecortina.eu/en/news/correre-sui-sentieri-di-cortina-nel-2027-c-e-il-delicious-trail-dolomi/",
+          "i": "https://lovecortina.eu/img/loc-cortina.jpg"
+        },
+        {
+          "p": "lovecourmayeur",
+          "t": "Mont Blanc area faces high avalanche danger on Saturday 2 January",
+          "s": "Heavy snow is raising the risk across the Aosta Valley, with level 4 in the Mont Blanc valleys. Take great care away from the pistes.",
+          "d": "2027-01-02",
+          "u": "https://lovecourmayeur.eu/en/news/monte-bianco-sabato-2-gennaio-pericolo-valanghe-forte/",
+          "i": "https://lovecourmayeur.eu/img/loc-courmayeur.jpg"
+        },
+        {
+          "p": "loveformentera",
+          "t": "Versos contra la venganza: la voz de un campesino de Formentera",
+          "s": "Un agricultor de la isla recurrió al verso para contar el terror de la represión y pidió que no hubiera venganza.",
+          "d": "2027-01-02",
+          "u": "https://loveformentera.eu/es/noticias/versi-contro-la-vendetta-la-voce-di-un-contadino-di-formentera/",
+          "i": "https://loveformentera.eu/img/hero-1.jpg"
+        },
+        {
+          "p": "loveiseo",
+          "t": "\"Metti in salvo l'autore\" returns to Iseo's Castello Oldofredi",
+          "s": "The initiative called \"Metti in salvo l'autore\" (roughly \"Save the author\") is back at Castello Oldofredi in Iseo. Dates and programme are not yet known.",
           "d": "2027-01-01",
-          "u": "https://lovesanremo.eu/en/news/capodanno-a-bordighera-piazza-gremita-per-l-arrivo-del-2027/",
-          "i": "https://lovesanremo.eu/img/loc-bordighera.jpg"
+          "u": "https://loveiseo.eu/en/news/iseo-metti-in-salvo-l-autore-si-ripresenta-al-castello-oldofredi/",
+          "i": "https://loveiseo.eu/img/is-iseo.jpg"
+        },
+        {
+          "p": "lovecomo",
+          "t": "A free afternoon at the opera: young voices compete in Como on 6 January",
+          "s": "The final of the AsLiCo singing competition at Teatro Sociale is open to the public on 6 January 2027 at 3.30 pm. Entry is free, but booking is required.",
+          "d": "2027-01-01",
+          "u": "https://lovecomo.eu/en/news/epifania-all-opera-a-como-la-finale-delle-giovani-voci-e-gratuita/",
+          "i": "https://lovecomo.eu/img/co-como.jpg"
         },
         {
           "p": "lovericcione",
@@ -978,20 +1034,12 @@
           "i": "https://lovejesolo.eu/img/loc-lido.jpg"
         },
         {
-          "p": "lovelignano",
-          "t": "Lignano pays tribute to Vanoni and Paoli",
-          "s": "A tribute in Lignano called Senza fine is dedicated to Italian music stars Ornella Vanoni and Gino Paoli.",
-          "d": "2027-01-01",
-          "u": "https://lovelignano.eu/en/news/lignano-rende-omaggio-a-vanoni-e-paoli/",
-          "i": "https://lovelignano.eu/img/loc-sabbiadoro.jpg"
-        },
-        {
           "p": "loveamalfi",
-          "t": "Positano asks New Year's revellers to skip the firecrackers",
-          "s": "Ahead of New Year's Eve, Positano's town council is urging people to give up firecrackers, because a celebration should not frighten anyone.",
+          "t": "Ravello welcomes 2027 with music at Villa Rufolo",
+          "s": "Villa Rufolo hosts the New Year's concert on the evening of 1 January 2027. It is a chance to start the year with music in Ravello.",
           "d": "2027-01-01",
-          "u": "https://loveamalfi.eu/en/news/positano-chiede-un-capodanno-senza-botti-che-spaventano/",
-          "i": "https://loveamalfi.eu/img/hero-2.jpg"
+          "u": "https://loveamalfi.eu/en/news/ravello-apre-il-2027-in-musica-a-villa-rufolo/",
+          "i": "https://loveamalfi.eu/img/loc-ravello.jpg"
         },
         {
           "p": "lovecapri",
@@ -1002,14 +1050,6 @@
           "i": "https://lovecapri.eu/img/loc-capri.jpg"
         },
         {
-          "p": "lovesalento",
-          "t": "Thirty soldiers due in Lecce as the new year begins",
-          "s": "From 1 January, Lecce can count on 30 military personnel under the Safe Streets operation, known as Strade Sicure.",
-          "d": "2027-01-01",
-          "u": "https://lovesalento.eu/en/news/sicurezza-a-lecce-trenta-soldati-in-arrivo-con-il-nuovo-anno/",
-          "i": "https://lovesalento.eu/img/loc-lecce.jpg"
-        },
-        {
           "p": "lovesmeralda",
           "t": "Porto Cervo ranks among Europe's ten sunniest spots",
           "s": "The well known Costa Smeralda village in Sardinia is the only Italian destination in a European top ten for sunshine.",
@@ -1018,52 +1058,12 @@
           "i": "https://lovesmeralda.eu/img/loc-portocervo.jpg"
         },
         {
-          "p": "lovecortina",
-          "t": "Tre Cime: the name Kolibris on Cima Grande",
-          "s": "The name Kolibris is linked to Cima Grande, part of the Tre Cime di Lavaredo group in the Dolomites.",
-          "d": "2027-01-01",
-          "u": "https://lovecortina.eu/en/news/tre-cime-sulla-grande-di-lavaredo-spunta-il-nome-kolibris/",
-          "i": "https://lovecortina.eu/img/loc-misurina.jpg"
-        },
-        {
           "p": "lovecampiglio",
           "t": "Alpen Suite Hotel deposits: consumer group Codici steps in over refunds",
           "s": "Italian consumer association Codici is taking action on the return of deposits linked to the Alpen Suite Hotel in Madonna di Campiglio.",
           "d": "2027-01-01",
           "u": "https://lovecampiglio.eu/en/news/caparre-all-alpen-suite-hotel-l-associazione-codici-si-muove-per-i-rim/",
           "i": "https://lovecampiglio.eu/img/loc-campiglio.jpg"
-        },
-        {
-          "p": "lovecourmayeur",
-          "t": "New rockfall protection on the A5 motorway towards Mont Blanc",
-          "s": "A new rockfall barrier has been installed on the motorway between Aosta and the Mont Blanc Tunnel.",
-          "d": "2027-01-01",
-          "u": "https://lovecourmayeur.eu/en/news/a5-verso-il-monte-bianco-arriva-una-nuova-protezione-contro-la-caduta/",
-          "i": "https://lovecourmayeur.eu/img/loc-bianco.jpg"
-        },
-        {
-          "p": "loveformentera",
-          "t": "El calendario «Pinta Europa» 2027 suma más participantes que nunca",
-          "s": "La edición de 2027 del calendario «Pinta Europa» marca un máximo de participación.",
-          "d": "2027-01-01",
-          "u": "https://loveformentera.eu/es/noticias/calendario-pinta-europa-2027-mai-cosi-tanti-partecipanti/",
-          "i": "https://loveformentera.eu/img/hero-3.jpg"
-        },
-        {
-          "p": "lovecomo",
-          "t": "Driving between Lake Como and Switzerland: toll discount and vignette rules for early 2027",
-          "s": "Half-price tolls for frequent users of the Como and Varese ring roads continue until 31 March 2027. The 2026 Swiss motorway vignette remains valid throughout January.",
-          "d": "2026-12-31",
-          "u": "https://lovecomo.eu/en/news/tra-como-e-la-svizzera-in-auto-sconto-in-tangenziale-e-vignetta-cosa-s/",
-          "i": "https://lovecomo.eu/img/co-como.jpg"
-        },
-        {
-          "p": "lovemaggiore",
-          "t": "New Year's Eve outdoors: Arona and Orta celebrate in the square",
-          "s": "Live music, DJ sets and a midnight toast: from Lake Orta to Arona on Lake Maggiore, the last night of the year moves into the open air.",
-          "d": "2026-12-31",
-          "u": "https://lovemaggiore.eu/en/news/capodanno-all-aperto-ad-arona-e-a-orta-si-brinda-in-piazza/",
-          "i": "https://lovemaggiore.eu/img/loc-arona.jpg"
         },
         {
           "p": "loveforte",
@@ -1115,19 +1115,59 @@
         },
         {
           "p": "lovegarda",
-          "t": "Bardolino rewards academic merit with new study grants",
-          "s": "The town of Bardolino on Lake Garda is offering study grants for the 2025/2026 school and academic year. Applications are due by Friday 15 January 2027.",
-          "d": "2027-01-01",
-          "u": "https://lovegarda.eu/en/news/bardolino-premia-il-merito-scolastico-aperto-il-bando-per-le-borse-di/",
-          "i": "https://lovegarda.eu/img/hero-2.jpg"
+          "t": "Tremosine: weekday delays ahead on the road to Tignale",
+          "s": "From 11 January to 26 February 2027, Provincial Road 38 will have alternating one-way traffic on weekdays, with possible stops of up to 15 minutes.",
+          "d": "2027-01-02",
+          "u": "https://lovegarda.eu/en/news/tremosine-sette-settimane-di-semafori-e-movieri-sulla-strada-per-tigna/",
+          "i": "https://lovegarda.eu/img/hero-1.jpg"
         },
         {
           "p": "loveportofino",
-          "t": "Portofino welcomes the New Year with Coro Mani Bianche and Sofia Liguori",
-          "s": "A New Year's concert is on the programme in Portofino, featuring the Coro Mani Bianche choir and Sofia Liguori.",
+          "t": "New Year's fun for children: face painting at Villa Devoto in Rapallo",
+          "s": "Villa Devoto in Rapallo is hosting a free New Year's party with face painting for children and their families.",
+          "d": "2027-01-02",
+          "u": "https://loveportofino.eu/en/news/rapallo-a-capodanno-i-bambini-si-colorano-il-viso-a-villa-devoto/",
+          "i": "https://loveportofino.eu/img/loc-rapallo.jpg"
+        },
+        {
+          "p": "lovesanremo",
+          "t": "Ventimiglia welcomes 2027 as 123 swimmers plunge in at Le Calandre",
+          "s": "The new year began with a winter dip at Le Calandre beach. Nico Martinetto is once again the Golden Walrus.",
+          "d": "2027-01-02",
+          "u": "https://lovesanremo.eu/en/news/capodanno-in-acqua-a-ventimiglia-alle-calandre-si-tuffano-in-123/",
+          "i": "https://lovesanremo.eu/img/loc-ventimiglia.jpg"
+        },
+        {
+          "p": "lovelignano",
+          "t": "Gospel voices to mark Epiphany at Lignano's Duomo",
+          "s": "The Harmony Gospel Singers will perform in Lignano's main church on Wednesday 6 January 2027.",
+          "d": "2027-01-02",
+          "u": "https://lovelignano.eu/en/news/epifania-in-musica-il-gospel-risuona-nel-duomo-di-lignano/",
+          "i": "https://lovelignano.eu/img/loc-sabbiadoro.jpg"
+        },
+        {
+          "p": "lovecourmayeur",
+          "t": "Exceptional snowfall hits Aosta Valley, with disruption in Courmayeur and La Thuile",
+          "s": "2027 has opened with an unusual amount of snow. The city of Aosta is buried, and two well-known mountain resorts are also facing serious difficulties.",
+          "d": "2027-01-02",
+          "u": "https://lovecourmayeur.eu/en/news/neve-eccezionale-in-valle-d-aosta-disagi-a-courmayeur-e-la-thuile/",
+          "i": "https://lovecourmayeur.eu/img/loc-courmayeur.jpg"
+        },
+        {
+          "p": "loveiseo",
+          "t": "Corte Franca: four villages among vineyards and noble homes",
+          "s": "Just a few kilometres from Lake Iseo, this Franciacorta municipality is made up of four villages, each with its own character.",
           "d": "2027-01-01",
-          "u": "https://loveportofino.eu/en/news/portofino-musica-di-capodanno-con-il-coro-mani-bianche-e-sofia-liguori/",
-          "i": "https://loveportofino.eu/img/hero-1.jpg"
+          "u": "https://loveiseo.eu/en/news/corte-franca-un-paese-in-quattro-tappe-tra-vigne-e-antiche-dimore/",
+          "i": "https://loveiseo.eu/img/is-franciacorta.jpg"
+        },
+        {
+          "p": "lovecomo",
+          "t": "An acoustic evening by the lake with Mario Venuti in Cernobbio",
+          "s": "On Saturday 2 January, from 9 to 11 pm, the Sicilian singer-songwriter plays at Villa d'Este on the closing night of the Jazz Nights. Booking is required.",
+          "d": "2027-01-01",
+          "u": "https://lovecomo.eu/en/news/cernobbio-una-serata-acustica-sul-lago-con-mario-venuti/",
+          "i": "https://lovecomo.eu/img/co-cernobbio.jpg"
         },
         {
           "p": "lovericcione",
@@ -1146,19 +1186,11 @@
           "i": "https://lovejesolo.eu/img/loc-lido.jpg"
         },
         {
-          "p": "lovelignano",
-          "t": "Sea for everyone in Lignano: Sea4All passes the 10,000 mark",
-          "s": "The initiative built around a sea open to all has recorded more than 10,000 person-days since 1987.",
-          "d": "2027-01-01",
-          "u": "https://lovelignano.eu/en/news/sea4all-a-lignano-superata-quota-10-000-nel-conto-iniziato-nel-1987/",
-          "i": "https://lovelignano.eu/img/loc-sabbiadoro.jpg"
-        },
-        {
           "p": "loveamalfi",
-          "t": "New Year's Eve in Nocelle: the Canto del Corriere takes over the square",
-          "s": "Nocelle, a hamlet of Positano, marks New Year's Eve outdoors in its square, with a song known as the Canto del Corriere at the heart of it.",
+          "t": "Positano asks New Year's revellers to skip the firecrackers",
+          "s": "Ahead of New Year's Eve, Positano's town council is urging people to give up firecrackers, because a celebration should not frighten anyone.",
           "d": "2027-01-01",
-          "u": "https://loveamalfi.eu/en/news/nocelle-saluta-l-anno-in-piazza-con-il-canto-del-corriere/",
+          "u": "https://loveamalfi.eu/en/news/positano-chiede-un-capodanno-senza-botti-che-spaventano/",
           "i": "https://loveamalfi.eu/img/hero-2.jpg"
         },
         {
@@ -1171,11 +1203,11 @@
         },
         {
           "p": "lovesalento",
-          "t": "A baby boy opens 2027 in Scorrano",
-          "s": "Salento's first baby of the year is a boy, born in Scorrano at 12:01 am.",
+          "t": "Thirty soldiers due in Lecce as the new year begins",
+          "s": "From 1 January, Lecce can count on 30 military personnel under the Safe Streets operation, known as Strade Sicure.",
           "d": "2027-01-01",
-          "u": "https://lovesalento.eu/en/news/scorrano-da-il-benvenuto-al-2027-con-un-bambino/",
-          "i": "https://lovesalento.eu/img/hero-4.jpg"
+          "u": "https://lovesalento.eu/en/news/sicurezza-a-lecce-trenta-soldati-in-arrivo-con-il-nuovo-anno/",
+          "i": "https://lovesalento.eu/img/loc-lecce.jpg"
         },
         {
           "p": "lovesmeralda",
@@ -1187,51 +1219,27 @@
         },
         {
           "p": "lovecortina",
-          "t": "Icy ground and cars everywhere: parking in Cortina turns tricky on Via dello Stadio",
-          "s": "Parking is falling short over the holidays. Cars are getting stuck on ice on Via dello Stadio, while local buses and ski buses remain underused.",
+          "t": "Tre Cime: the name Kolibris on Cima Grande",
+          "s": "The name Kolibris is linked to Cima Grande, part of the Tre Cime di Lavaredo group in the Dolomites.",
           "d": "2027-01-01",
-          "u": "https://lovecortina.eu/en/news/cortina-ghiaccio-e-auto-ovunque-in-via-dello-stadio-la-sosta-diventa-u/",
-          "i": "https://lovecortina.eu/img/loc-cortina.jpg"
-        },
-        {
-          "p": "lovecourmayeur",
-          "t": "KebAlps: kebab meets Fontina cheese in La Thuile",
-          "s": "Two young brothers are behind KebAlps, an idea in La Thuile that pairs kebab with the Aosta Valley's best known cheese.",
-          "d": "2027-01-01",
-          "u": "https://lovecourmayeur.eu/en/news/kebalps-a-la-thuile-il-kebab-parla-valdostano-con-la-fontina/",
-          "i": "https://lovecourmayeur.eu/img/loc-pre.jpg"
+          "u": "https://lovecortina.eu/en/news/tre-cime-sulla-grande-di-lavaredo-spunta-il-nome-kolibris/",
+          "i": "https://lovecortina.eu/img/loc-misurina.jpg"
         },
         {
           "p": "loveformentera",
-          "t": "El año empieza con mala mar: aviso amarillo en Formentera hasta el domingo",
-          "s": "Olas de dos a tres metros y viento: el aviso afecta a Formentera e Ibiza del viernes 1 al domingo 3 de enero de 2027.",
+          "t": "El calendario «Pinta Europa» 2027 suma más participantes que nunca",
+          "s": "La edición de 2027 del calendario «Pinta Europa» marca un máximo de participación.",
           "d": "2027-01-01",
-          "u": "https://loveformentera.eu/es/noticias/mare-mosso-a-inizio-anno-allerta-gialla-a-formentera-fino-a-domenica/",
-          "i": "https://loveformentera.eu/img/hero-2.jpg"
-        },
-        {
-          "p": "loveiseo",
-          "t": "Val Palot reconnected as Pisogne's mountain road reopens after rockfall",
-          "s": "The Mora road in Pisogne, the main link to Val Palot, Fraine and Sonvico, is open again. The work cost 1.8 million euros.",
-          "d": "2026-12-31",
-          "u": "https://loveiseo.eu/en/news/val-palot-si-torna-a-salire-da-mora-finito-l-isolamento-dopo-la-frana/",
-          "i": "https://loveiseo.eu/img/is-lovere.jpg"
-        },
-        {
-          "p": "lovecomo",
-          "t": "New Year's Day in Argegno: a village turns into a living nativity",
-          "s": "On 1 January the old centre of Argegno hosts \"I Capell\", a costumed living nativity with scenes from the birth and life of Jesus.",
-          "d": "2026-12-31",
-          "u": "https://lovecomo.eu/en/news/capodanno-ad-argegno-il-borgo-diventa-un-presepe-vivente/",
-          "i": "https://lovecomo.eu/img/co-villa.jpg"
+          "u": "https://loveformentera.eu/es/noticias/calendario-pinta-europa-2027-mai-cosi-tanti-partecipanti/",
+          "i": "https://loveformentera.eu/img/hero-3.jpg"
         },
         {
           "p": "lovemaggiore",
-          "t": "Voci e Luci: evening cruises, road trains and theatrical tours on two lakes",
-          "s": "The \"Voci e Luci\" (Voices and Lights) programme brings evening boat trips, little tourist trains and dramatised tours to Lake Maggiore and Lake Orta.",
+          "t": "New Year's Eve outdoors: Arona and Orta celebrate in the square",
+          "s": "Live music, DJ sets and a midnight toast: from Lake Orta to Arona on Lake Maggiore, the last night of the year moves into the open air.",
           "d": "2026-12-31",
-          "u": "https://lovemaggiore.eu/en/news/voci-e-luci-sui-laghi-maggiore-e-d-orta-esperienze-in-battello-in-tren/",
-          "i": "https://lovemaggiore.eu/img/hero-2.jpg"
+          "u": "https://lovemaggiore.eu/en/news/capodanno-all-aperto-ad-arona-e-a-orta-si-brinda-in-piazza/",
+          "i": "https://lovemaggiore.eu/img/loc-arona.jpg"
         },
         {
           "p": "loveforte",
@@ -1240,48 +1248,96 @@
           "d": "2026-12-31",
           "u": "https://loveforte.eu/en/news/fabrizio-guidi-porta-le-sue-sculture-narrate-a-forte-dei-marmi/",
           "i": "https://loveforte.eu/img/loc-forte.jpg"
-        },
-        {
-          "p": "lovesanremo",
-          "t": "Seeing in the New Year in Bussana: church celebrations planned",
-          "s": "Bussana, part of Sanremo, is marking the end of the year and the feast of Mary, Mother of God, with religious celebrations.",
-          "d": "2026-12-31",
-          "u": "https://lovesanremo.eu/en/news/capodanno-di-fede-a-bussana-in-programma-le-celebrazioni-religiose/",
-          "i": "https://lovesanremo.eu/img/loc-sanremo.jpg"
         }
       ],
       "it": [
         {
           "p": "lovegarda",
-          "t": "Bardolino, tre mercoledì di storie per i più piccoli in biblioteca",
-          "s": "Il 20 gennaio, il 17 febbraio e il 17 marzo 2027 tornano le letture per bambini a Villa Carrara Bottagisio. La partecipazione è libera e gratuita.",
-          "d": "2027-01-01",
-          "u": "https://lovegarda.eu/notizie/bardolino-tre-mercoledi-di-storie-per-i-piu-piccoli-in-biblioteca/",
+          "t": "Fantascienza e scienza a Peschiera: due giorni tra saghe e stelle",
+          "s": "Il 16 e 17 gennaio 2027 il Parc Hotel ospita la quarta Sci-Fi Universe, con conferenze, workshop, cosplay e incontri. I posti sono limitati.",
+          "d": "2027-01-02",
+          "u": "https://lovegarda.eu/notizie/fantascienza-e-scienza-a-peschiera-due-giorni-tra-saghe-e-stelle/",
           "i": "https://lovegarda.eu/img/sp-malcesine.jpg"
         },
         {
-          "p": "loveiseo",
-          "t": "Corte Franca, un paese in quattro tappe tra vigne e antiche dimore",
-          "s": "Borgonato, Colombaro, Nigoline e Timoline formano un comune della Franciacorta senza un unico centro: ecco cosa scoprire, a pochi chilometri dal Lago d'Iseo.",
-          "d": "2027-01-01",
-          "u": "https://loveiseo.eu/notizie/corte-franca-un-paese-in-quattro-tappe-tra-vigne-e-antiche-dimore/",
-          "i": "https://loveiseo.eu/img/is-franciacorta.jpg"
+          "p": "lovemaggiore",
+          "t": "Arona, un nuovo ambulatorio per chi è rimasto senza medico di famiglia",
+          "s": "In arrivo ad Arona un ambulatorio pensato per i pazienti che non hanno più un medico di riferimento. I dettagli operativi sono ancora da conoscere.",
+          "d": "2027-01-02",
+          "u": "https://lovemaggiore.eu/notizie/arona-un-nuovo-ambulatorio-per-chi-e-rimasto-senza-medico-di-famiglia/",
+          "i": "https://lovemaggiore.eu/img/loc-arona.jpg"
         },
         {
           "p": "loveportofino",
-          "t": "Musica sul mare a Rapallo: il lungomare si riempie con Dj Rambo",
-          "s": "Centinaia di persone si sono ritrovate sul lungomare di Rapallo per ascoltare la musica di Dj Rambo.",
-          "d": "2027-01-01",
-          "u": "https://loveportofino.eu/notizie/musica-sul-mare-a-rapallo-il-lungomare-si-riempie-con-dj-rambo/",
+          "t": "Rapallo, stop alla sede Asl che segue le dipendenze",
+          "s": "L'Asl chiude la sede di Rapallo del Servizio per le dipendenze. Restano da chiarire tempi, motivi e soluzioni per chi la frequenta.",
+          "d": "2027-01-02",
+          "u": "https://loveportofino.eu/notizie/rapallo-stop-alla-sede-asl-che-segue-le-dipendenze/",
           "i": "https://loveportofino.eu/img/loc-rapallo.jpg"
         },
         {
           "p": "lovesanremo",
-          "t": "Capodanno a Bordighera: piazza gremita per l'arrivo del 2027",
-          "s": "Più di duemila persone hanno salutato il nuovo anno all'aperto, tra musica, danze e uno spettacolo di luci laser.",
+          "t": "Sanremo, il Casinò a quota 60 milioni e con più visitatori",
+          "s": "La casa da gioco sanremese raggiunge 60 milioni di euro di incassi. Aumentano anche le presenze nelle sale.",
+          "d": "2027-01-02",
+          "u": "https://lovesanremo.eu/notizie/sanremo-il-casino-a-quota-60-milioni-e-con-piu-visitatori/",
+          "i": "https://lovesanremo.eu/img/loc-sanremo.jpg"
+        },
+        {
+          "p": "lovelignano",
+          "t": "Lignano Sabbiadoro e il Festival olimpico giovanile europeo: appuntamento nel 2027",
+          "s": "Il nome di Lignano Sabbiadoro è legato all'edizione 2027 dello European Youth Olympic Festival. I dettagli del programma non sono indicati.",
+          "d": "2027-01-02",
+          "u": "https://lovelignano.eu/notizie/lignano-sabbiadoro-e-il-festival-olimpico-giovanile-europeo-appuntamen/",
+          "i": "https://lovelignano.eu/img/loc-sabbiadoro.jpg"
+        },
+        {
+          "p": "lovesalento",
+          "t": "Migrantes Lecce va online per raccontare chi resta ai margini dello sguardo",
+          "s": "Un nuovo sito per Migrantes Lecce, con l'obiettivo di dare ascolto a quella parte di umanità che nel Salento spesso non si vede.",
+          "d": "2027-01-02",
+          "u": "https://lovesalento.eu/notizie/migrantes-lecce-va-online-per-raccontare-chi-resta-ai-margini-dello-sg/",
+          "i": "https://lovesalento.eu/img/loc-lecce.jpg"
+        },
+        {
+          "p": "lovecortina",
+          "t": "Correre sui sentieri di Cortina: nel 2027 c'è il Delicious Trail Dolomiti",
+          "s": "Il trail running torna protagonista nella conca ampezzana con il Delicious Trail Dolomiti 2027. Ecco cosa controllare prima di organizzare la trasferta.",
+          "d": "2027-01-02",
+          "u": "https://lovecortina.eu/notizie/correre-sui-sentieri-di-cortina-nel-2027-c-e-il-delicious-trail-dolomi/",
+          "i": "https://lovecortina.eu/img/loc-cortina.jpg"
+        },
+        {
+          "p": "lovecourmayeur",
+          "t": "Monte Bianco, sabato 2 gennaio pericolo valanghe forte",
+          "s": "La neve abbondante fa salire il rischio in Valle d'Aosta: grado 4 nelle valli del Monte Bianco. Serve molta prudenza fuori dalle piste.",
+          "d": "2027-01-02",
+          "u": "https://lovecourmayeur.eu/notizie/monte-bianco-sabato-2-gennaio-pericolo-valanghe-forte/",
+          "i": "https://lovecourmayeur.eu/img/loc-courmayeur.jpg"
+        },
+        {
+          "p": "loveformentera",
+          "t": "Versi contro la vendetta: la voce di un contadino di Formentera",
+          "s": "Un agricoltore dell'isola affidò alla poesia il racconto della paura vissuta durante la repressione, con un invito a non vendicarsi.",
+          "d": "2027-01-02",
+          "u": "https://loveformentera.eu/it/notizie/versi-contro-la-vendetta-la-voce-di-un-contadino-di-formentera/",
+          "i": "https://loveformentera.eu/img/hero-1.jpg"
+        },
+        {
+          "p": "loveiseo",
+          "t": "Iseo, \"Metti in salvo l'autore\" si ripresenta al Castello Oldofredi",
+          "s": "L'iniziativa dal titolo \"Metti in salvo l'autore\" torna a Iseo, negli spazi del Castello Oldofredi. Date e programma non sono indicati nelle informazioni disponibili.",
           "d": "2027-01-01",
-          "u": "https://lovesanremo.eu/notizie/capodanno-a-bordighera-piazza-gremita-per-l-arrivo-del-2027/",
-          "i": "https://lovesanremo.eu/img/loc-bordighera.jpg"
+          "u": "https://loveiseo.eu/notizie/iseo-metti-in-salvo-l-autore-si-ripresenta-al-castello-oldofredi/",
+          "i": "https://loveiseo.eu/img/is-iseo.jpg"
+        },
+        {
+          "p": "lovecomo",
+          "t": "Epifania all'opera a Como: la finale delle giovani voci è gratuita",
+          "s": "Il 6 gennaio 2027 alle 15.30 il Teatro Sociale apre al pubblico la finale del Concorso AsLiCo. Ingresso libero, ma serve la prenotazione.",
+          "d": "2027-01-01",
+          "u": "https://lovecomo.eu/notizie/epifania-all-opera-a-como-la-finale-delle-giovani-voci-e-gratuita/",
+          "i": "https://lovecomo.eu/img/co-como.jpg"
         },
         {
           "p": "lovericcione",
@@ -1300,20 +1356,12 @@
           "i": "https://lovejesolo.eu/img/loc-lido.jpg"
         },
         {
-          "p": "lovelignano",
-          "t": "Lignano rende omaggio a Vanoni e Paoli",
-          "s": "A Lignano un omaggio intitolato Senza fine è dedicato a Ornella Vanoni e Gino Paoli.",
-          "d": "2027-01-01",
-          "u": "https://lovelignano.eu/notizie/lignano-rende-omaggio-a-vanoni-e-paoli/",
-          "i": "https://lovelignano.eu/img/loc-sabbiadoro.jpg"
-        },
-        {
           "p": "loveamalfi",
-          "t": "Positano chiede un Capodanno senza botti che spaventano",
-          "s": "Alla vigilia del nuovo anno il Comune di Positano invita a rinunciare ai botti: la festa non deve fare paura a nessuno.",
+          "t": "Ravello apre il 2027 in musica a Villa Rufolo",
+          "s": "La sera del 1° gennaio 2027 Villa Rufolo ospita il concerto di Capodanno. Un appuntamento per iniziare l'anno a Ravello.",
           "d": "2027-01-01",
-          "u": "https://loveamalfi.eu/notizie/positano-chiede-un-capodanno-senza-botti-che-spaventano/",
-          "i": "https://loveamalfi.eu/img/hero-2.jpg"
+          "u": "https://loveamalfi.eu/notizie/ravello-apre-il-2027-in-musica-a-villa-rufolo/",
+          "i": "https://loveamalfi.eu/img/loc-ravello.jpg"
         },
         {
           "p": "lovecapri",
@@ -1324,14 +1372,6 @@
           "i": "https://lovecapri.eu/img/loc-capri.jpg"
         },
         {
-          "p": "lovesalento",
-          "t": "Sicurezza a Lecce, trenta soldati in arrivo con il nuovo anno",
-          "s": "Dal primo gennaio Lecce può contare su 30 militari nell'ambito dell'operazione Strade Sicure.",
-          "d": "2027-01-01",
-          "u": "https://lovesalento.eu/notizie/sicurezza-a-lecce-trenta-soldati-in-arrivo-con-il-nuovo-anno/",
-          "i": "https://lovesalento.eu/img/loc-lecce.jpg"
-        },
-        {
           "p": "lovesmeralda",
           "t": "Porto Cervo tra le dieci mete più assolate d'Europa",
           "s": "La località della Costa Smeralda è l'unica italiana in una top 10 europea dedicata al sole, un tema che tocca anche chi sogna casa al mare.",
@@ -1340,52 +1380,12 @@
           "i": "https://lovesmeralda.eu/img/loc-portocervo.jpg"
         },
         {
-          "p": "lovecortina",
-          "t": "Tre Cime, sulla Grande di Lavaredo spunta il nome Kolibris",
-          "s": "Il nome Kolibris è legato alla Cima Grande, nel gruppo delle Tre Cime di Lavaredo, nelle Dolomiti.",
-          "d": "2027-01-01",
-          "u": "https://lovecortina.eu/notizie/tre-cime-sulla-grande-di-lavaredo-spunta-il-nome-kolibris/",
-          "i": "https://lovecortina.eu/img/loc-misurina.jpg"
-        },
-        {
           "p": "lovecampiglio",
           "t": "Caparre all'Alpen Suite Hotel: l'associazione Codici si muove per i rimborsi",
           "s": "L'associazione di consumatori Codici interviene sulla restituzione delle caparre legate all'Alpen Suite Hotel di Madonna di Campiglio.",
           "d": "2027-01-01",
           "u": "https://lovecampiglio.eu/notizie/caparre-all-alpen-suite-hotel-l-associazione-codici-si-muove-per-i-rim/",
           "i": "https://lovecampiglio.eu/img/loc-campiglio.jpg"
-        },
-        {
-          "p": "lovecourmayeur",
-          "t": "A5 verso il Monte Bianco, arriva una nuova protezione contro la caduta massi",
-          "s": "Sull'autostrada tra Aosta e il Traforo del Monte Bianco è stata installata una nuova barriera paramassi.",
-          "d": "2027-01-01",
-          "u": "https://lovecourmayeur.eu/notizie/a5-verso-il-monte-bianco-arriva-una-nuova-protezione-contro-la-caduta/",
-          "i": "https://lovecourmayeur.eu/img/loc-bianco.jpg"
-        },
-        {
-          "p": "loveformentera",
-          "t": "Calendario «Pinta Europa» 2027: mai così tanti partecipanti",
-          "s": "L'edizione 2027 del calendario «Pinta Europa» segna un primato di adesioni.",
-          "d": "2027-01-01",
-          "u": "https://loveformentera.eu/it/notizie/calendario-pinta-europa-2027-mai-cosi-tanti-partecipanti/",
-          "i": "https://loveformentera.eu/img/hero-3.jpg"
-        },
-        {
-          "p": "lovecomo",
-          "t": "Tra Como e la Svizzera in auto: sconto in tangenziale e vignetta, cosa sapere a inizio 2027",
-          "s": "Il pedaggio dimezzato per chi usa spesso le tangenziali di Como e Varese continua fino al 31 marzo 2027. La vignetta svizzera 2026 vale ancora per tutto gennaio.",
-          "d": "2026-12-31",
-          "u": "https://lovecomo.eu/notizie/tra-como-e-la-svizzera-in-auto-sconto-in-tangenziale-e-vignetta-cosa-s/",
-          "i": "https://lovecomo.eu/img/co-como.jpg"
-        },
-        {
-          "p": "lovemaggiore",
-          "t": "Capodanno all'aperto: ad Arona e a Orta si brinda in piazza",
-          "s": "Musica dal vivo, dj set e brindisi: per l'ultima notte dell'anno la festa si sposta in piazza, dal Lago d'Orta ad Arona, sul Lago Maggiore.",
-          "d": "2026-12-31",
-          "u": "https://lovemaggiore.eu/notizie/capodanno-all-aperto-ad-arona-e-a-orta-si-brinda-in-piazza/",
-          "i": "https://lovemaggiore.eu/img/loc-arona.jpg"
         },
         {
           "p": "loveforte",
@@ -1437,19 +1437,59 @@
         },
         {
           "p": "lovegarda",
-          "t": "Bardolino premia il merito scolastico: aperto il bando per le borse di studio",
-          "s": "Il Comune di Bardolino mette a disposizione borse di studio per l'anno 2025/2026. C'è tempo fino a venerdì 15 gennaio 2027 per presentare la domanda.",
-          "d": "2027-01-01",
-          "u": "https://lovegarda.eu/notizie/bardolino-premia-il-merito-scolastico-aperto-il-bando-per-le-borse-di/",
-          "i": "https://lovegarda.eu/img/hero-2.jpg"
+          "t": "Tremosine, sette settimane di semafori e movieri sulla strada per Tignale",
+          "s": "Dall'11 gennaio al 26 febbraio 2027, nei giorni feriali, sulla Provinciale 38 si viaggia a senso unico alternato. Possibili anche stop fino a 15 minuti.",
+          "d": "2027-01-02",
+          "u": "https://lovegarda.eu/notizie/tremosine-sette-settimane-di-semafori-e-movieri-sulla-strada-per-tigna/",
+          "i": "https://lovegarda.eu/img/hero-1.jpg"
         },
         {
           "p": "loveportofino",
-          "t": "Portofino, musica di Capodanno con il Coro Mani Bianche e Sofia Liguori",
-          "s": "Il borgo ha in programma un concerto di Capodanno che vede protagonisti il Coro Mani Bianche e Sofia Liguori.",
+          "t": "Rapallo, a Capodanno i bambini si colorano il viso a Villa Devoto",
+          "s": "Per Capodanno Villa Devoto, a Rapallo, ospita una festa gratuita con il truccabimbi, pensata per i più piccoli e le loro famiglie.",
+          "d": "2027-01-02",
+          "u": "https://loveportofino.eu/notizie/rapallo-a-capodanno-i-bambini-si-colorano-il-viso-a-villa-devoto/",
+          "i": "https://loveportofino.eu/img/loc-rapallo.jpg"
+        },
+        {
+          "p": "lovesanremo",
+          "t": "Capodanno in acqua a Ventimiglia: alle Calandre si tuffano in 123",
+          "s": "Il 2027 si apre con un bagno invernale nel mare delle Calandre. Il titolo di Tricheco d'oro resta a Nico Martinetto.",
+          "d": "2027-01-02",
+          "u": "https://lovesanremo.eu/notizie/capodanno-in-acqua-a-ventimiglia-alle-calandre-si-tuffano-in-123/",
+          "i": "https://lovesanremo.eu/img/loc-ventimiglia.jpg"
+        },
+        {
+          "p": "lovelignano",
+          "t": "Epifania in musica: il gospel risuona nel Duomo di Lignano",
+          "s": "Mercoledì 6 gennaio 2027 gli Harmony Gospel Singers si esibiscono nel Duomo di Lignano.",
+          "d": "2027-01-02",
+          "u": "https://lovelignano.eu/notizie/epifania-in-musica-il-gospel-risuona-nel-duomo-di-lignano/",
+          "i": "https://lovelignano.eu/img/loc-sabbiadoro.jpg"
+        },
+        {
+          "p": "lovecourmayeur",
+          "t": "Neve eccezionale in Valle d'Aosta: disagi a Courmayeur e La Thuile",
+          "s": "Il 2027 si apre con una nevicata fuori dal comune. Aosta è sommersa e si segnalano forti disagi anche in due note località di montagna.",
+          "d": "2027-01-02",
+          "u": "https://lovecourmayeur.eu/notizie/neve-eccezionale-in-valle-d-aosta-disagi-a-courmayeur-e-la-thuile/",
+          "i": "https://lovecourmayeur.eu/img/loc-courmayeur.jpg"
+        },
+        {
+          "p": "loveiseo",
+          "t": "Corte Franca, un paese in quattro tappe tra vigne e antiche dimore",
+          "s": "Borgonato, Colombaro, Nigoline e Timoline formano un comune della Franciacorta senza un unico centro: ecco cosa scoprire, a pochi chilometri dal Lago d'Iseo.",
           "d": "2027-01-01",
-          "u": "https://loveportofino.eu/notizie/portofino-musica-di-capodanno-con-il-coro-mani-bianche-e-sofia-liguori/",
-          "i": "https://loveportofino.eu/img/hero-1.jpg"
+          "u": "https://loveiseo.eu/notizie/corte-franca-un-paese-in-quattro-tappe-tra-vigne-e-antiche-dimore/",
+          "i": "https://loveiseo.eu/img/is-franciacorta.jpg"
+        },
+        {
+          "p": "lovecomo",
+          "t": "Cernobbio, una serata acustica sul lago con Mario Venuti",
+          "s": "Sabato 2 gennaio, dalle 21 alle 23, il cantautore siciliano suona a Villa d'Este per l'ultima serata delle Jazz Nights. Serve la prenotazione.",
+          "d": "2027-01-01",
+          "u": "https://lovecomo.eu/notizie/cernobbio-una-serata-acustica-sul-lago-con-mario-venuti/",
+          "i": "https://lovecomo.eu/img/co-cernobbio.jpg"
         },
         {
           "p": "lovericcione",
@@ -1468,19 +1508,11 @@
           "i": "https://lovejesolo.eu/img/loc-lido.jpg"
         },
         {
-          "p": "lovelignano",
-          "t": "Sea4All a Lignano: superata quota 10.000 nel conto iniziato nel 1987",
-          "s": "L'iniziativa legata a un mare aperto a tutti ha oltrepassato le 10.000 giornate-persona dal 1987.",
-          "d": "2027-01-01",
-          "u": "https://lovelignano.eu/notizie/sea4all-a-lignano-superata-quota-10-000-nel-conto-iniziato-nel-1987/",
-          "i": "https://lovelignano.eu/img/loc-sabbiadoro.jpg"
-        },
-        {
           "p": "loveamalfi",
-          "t": "Nocelle saluta l'anno in piazza con il canto del Corriere",
-          "s": "Nella frazione di Positano l'appuntamento di San Silvestro è all'aperto, in piazza, e ha per protagonista il canto del Corriere.",
+          "t": "Positano chiede un Capodanno senza botti che spaventano",
+          "s": "Alla vigilia del nuovo anno il Comune di Positano invita a rinunciare ai botti: la festa non deve fare paura a nessuno.",
           "d": "2027-01-01",
-          "u": "https://loveamalfi.eu/notizie/nocelle-saluta-l-anno-in-piazza-con-il-canto-del-corriere/",
+          "u": "https://loveamalfi.eu/notizie/positano-chiede-un-capodanno-senza-botti-che-spaventano/",
           "i": "https://loveamalfi.eu/img/hero-2.jpg"
         },
         {
@@ -1493,11 +1525,11 @@
         },
         {
           "p": "lovesalento",
-          "t": "Scorrano dà il benvenuto al 2027 con un bambino",
-          "s": "È un maschietto il primo nato dell'anno nel Salento: è venuto al mondo a Scorrano alle 00:01.",
+          "t": "Sicurezza a Lecce, trenta soldati in arrivo con il nuovo anno",
+          "s": "Dal primo gennaio Lecce può contare su 30 militari nell'ambito dell'operazione Strade Sicure.",
           "d": "2027-01-01",
-          "u": "https://lovesalento.eu/notizie/scorrano-da-il-benvenuto-al-2027-con-un-bambino/",
-          "i": "https://lovesalento.eu/img/hero-4.jpg"
+          "u": "https://lovesalento.eu/notizie/sicurezza-a-lecce-trenta-soldati-in-arrivo-con-il-nuovo-anno/",
+          "i": "https://lovesalento.eu/img/loc-lecce.jpg"
         },
         {
           "p": "lovesmeralda",
@@ -1509,51 +1541,27 @@
         },
         {
           "p": "lovecortina",
-          "t": "Cortina, ghiaccio e auto ovunque: in via dello Stadio la sosta diventa una trappola",
-          "s": "Nel pieno delle feste i parcheggi non bastano. In via dello Stadio diverse auto restano bloccate sul ghiaccio, mentre bus e skibus sono poco sfruttati.",
+          "t": "Tre Cime, sulla Grande di Lavaredo spunta il nome Kolibris",
+          "s": "Il nome Kolibris è legato alla Cima Grande, nel gruppo delle Tre Cime di Lavaredo, nelle Dolomiti.",
           "d": "2027-01-01",
-          "u": "https://lovecortina.eu/notizie/cortina-ghiaccio-e-auto-ovunque-in-via-dello-stadio-la-sosta-diventa-u/",
-          "i": "https://lovecortina.eu/img/loc-cortina.jpg"
-        },
-        {
-          "p": "lovecourmayeur",
-          "t": "KebAlps, a La Thuile il kebab parla valdostano con la Fontina",
-          "s": "Due giovani fratelli hanno ideato KebAlps, una proposta che a La Thuile unisce il kebab al formaggio simbolo della Valle d'Aosta.",
-          "d": "2027-01-01",
-          "u": "https://lovecourmayeur.eu/notizie/kebalps-a-la-thuile-il-kebab-parla-valdostano-con-la-fontina/",
-          "i": "https://lovecourmayeur.eu/img/loc-pre.jpg"
+          "u": "https://lovecortina.eu/notizie/tre-cime-sulla-grande-di-lavaredo-spunta-il-nome-kolibris/",
+          "i": "https://lovecortina.eu/img/loc-misurina.jpg"
         },
         {
           "p": "loveformentera",
-          "t": "Mare mosso a inizio anno: allerta gialla a Formentera fino a domenica",
-          "s": "Onde tra due e tre metri e vento: l'avviso riguarda Formentera e Ibiza da venerdì 1 a domenica 3 gennaio 2027.",
+          "t": "Calendario «Pinta Europa» 2027: mai così tanti partecipanti",
+          "s": "L'edizione 2027 del calendario «Pinta Europa» segna un primato di adesioni.",
           "d": "2027-01-01",
-          "u": "https://loveformentera.eu/it/notizie/mare-mosso-a-inizio-anno-allerta-gialla-a-formentera-fino-a-domenica/",
-          "i": "https://loveformentera.eu/img/hero-2.jpg"
-        },
-        {
-          "p": "loveiseo",
-          "t": "Val Palot, si torna a salire da Mora: finito l'isolamento dopo la frana",
-          "s": "A Pisogne ha riaperto la strada di Mora, il collegamento principale con Val Palot, Fraine e Sonvico. L'intervento è costato 1,8 milioni di euro.",
-          "d": "2026-12-31",
-          "u": "https://loveiseo.eu/notizie/val-palot-si-torna-a-salire-da-mora-finito-l-isolamento-dopo-la-frana/",
-          "i": "https://loveiseo.eu/img/is-lovere.jpg"
-        },
-        {
-          "p": "lovecomo",
-          "t": "Capodanno ad Argegno: il borgo diventa un presepe vivente",
-          "s": "Il 1° gennaio il centro storico di Argegno ospita \"I Capell\", la rappresentazione in costume che accompagna i visitatori dalla Natività alla vita di Gesù.",
-          "d": "2026-12-31",
-          "u": "https://lovecomo.eu/notizie/capodanno-ad-argegno-il-borgo-diventa-un-presepe-vivente/",
-          "i": "https://lovecomo.eu/img/co-villa.jpg"
+          "u": "https://loveformentera.eu/it/notizie/calendario-pinta-europa-2027-mai-cosi-tanti-partecipanti/",
+          "i": "https://loveformentera.eu/img/hero-3.jpg"
         },
         {
           "p": "lovemaggiore",
-          "t": "Voci e Luci: sui laghi Maggiore e d'Orta esperienze in battello, in trenino e a teatro",
-          "s": "La rassegna \"Voci e Luci\" ha un calendario tra Lago Maggiore e Lago d'Orta con crociere serali, trenini e visite teatralizzate.",
+          "t": "Capodanno all'aperto: ad Arona e a Orta si brinda in piazza",
+          "s": "Musica dal vivo, dj set e brindisi: per l'ultima notte dell'anno la festa si sposta in piazza, dal Lago d'Orta ad Arona, sul Lago Maggiore.",
           "d": "2026-12-31",
-          "u": "https://lovemaggiore.eu/notizie/voci-e-luci-sui-laghi-maggiore-e-d-orta-esperienze-in-battello-in-tren/",
-          "i": "https://lovemaggiore.eu/img/hero-2.jpg"
+          "u": "https://lovemaggiore.eu/notizie/capodanno-all-aperto-ad-arona-e-a-orta-si-brinda-in-piazza/",
+          "i": "https://lovemaggiore.eu/img/loc-arona.jpg"
         },
         {
           "p": "loveforte",
@@ -1562,48 +1570,96 @@
           "d": "2026-12-31",
           "u": "https://loveforte.eu/notizie/fabrizio-guidi-porta-le-sue-sculture-narrate-a-forte-dei-marmi/",
           "i": "https://loveforte.eu/img/loc-forte.jpg"
-        },
-        {
-          "p": "lovesanremo",
-          "t": "Capodanno di fede a Bussana: in programma le celebrazioni religiose",
-          "s": "A Bussana di Sanremo la chiusura dell'anno e la festa di Maria Santissima Madre di Dio sono accompagnate da celebrazioni dedicate.",
-          "d": "2026-12-31",
-          "u": "https://lovesanremo.eu/notizie/capodanno-di-fede-a-bussana-in-programma-le-celebrazioni-religiose/",
-          "i": "https://lovesanremo.eu/img/loc-sanremo.jpg"
         }
       ],
       "de": [
         {
           "p": "lovegarda",
-          "t": "Vorlesestunden für Kinder: Bardolino lädt an drei Mittwochen in die Bibliothek",
-          "s": "Am 20. Januar, 17. Februar und 17. März 2027 wird in der Villa Carrara Bottagisio für die Kleinsten vorgelesen. Die Teilnahme ist frei und kostenlos.",
-          "d": "2027-01-01",
-          "u": "https://lovegarda.eu/de/news/bardolino-tre-mercoledi-di-storie-per-i-piu-piccoli-in-biblioteca/",
+          "t": "Science-Fiction trifft Wissenschaft: ein Wochenende in Peschiera",
+          "s": "Am 16. und 17. Januar 2027 findet im Parc Hotel die vierte Sci-Fi Universe statt, mit Vorträgen, Workshops und Cosplay. Die Plätze sind begrenzt.",
+          "d": "2027-01-02",
+          "u": "https://lovegarda.eu/de/news/fantascienza-e-scienza-a-peschiera-due-giorni-tra-saghe-e-stelle/",
           "i": "https://lovegarda.eu/img/sp-malcesine.jpg"
         },
         {
-          "p": "loveiseo",
-          "t": "Corte Franca: Vier Dörfer, Weinberge und alte Herrenhäuser",
-          "s": "Die Gemeinde in der Franciacorta, nur wenige Kilometer vom Iseosee entfernt, besteht aus vier Ortsteilen mit jeweils eigenem Charakter.",
-          "d": "2027-01-01",
-          "u": "https://loveiseo.eu/de/news/corte-franca-un-paese-in-quattro-tappe-tra-vigne-e-antiche-dimore/",
-          "i": "https://loveiseo.eu/img/is-franciacorta.jpg"
+          "p": "lovemaggiore",
+          "t": "Arona: Neue Ambulanz für Patienten ohne Hausarzt",
+          "s": "In Arona soll eine neue Arztpraxis für Menschen entstehen, die keinen Hausarzt mehr haben. Einzelheiten zum Betrieb sind noch nicht bekannt.",
+          "d": "2027-01-02",
+          "u": "https://lovemaggiore.eu/de/news/arona-un-nuovo-ambulatorio-per-chi-e-rimasto-senza-medico-di-famiglia/",
+          "i": "https://lovemaggiore.eu/img/loc-arona.jpg"
         },
         {
           "p": "loveportofino",
-          "t": "Musik am Meer: Hunderte feiern mit DJ Rambo in Rapallo",
-          "s": "Hunderte Menschen kamen an die Uferpromenade von Rapallo, um zur Musik von DJ Rambo zusammenzukommen.",
-          "d": "2027-01-01",
-          "u": "https://loveportofino.eu/de/news/musica-sul-mare-a-rapallo-il-lungomare-si-riempie-con-dj-rambo/",
+          "t": "Rapallo verliert Anlaufstelle für Suchtkranke",
+          "s": "Die Gesundheitsbehörde Asl schließt den Standort Rapallo ihres Dienstes für Suchterkrankungen. Zeitpunkt, Gründe und Alternativen sind noch offen.",
+          "d": "2027-01-02",
+          "u": "https://loveportofino.eu/de/news/rapallo-stop-alla-sede-asl-che-segue-le-dipendenze/",
           "i": "https://loveportofino.eu/img/loc-rapallo.jpg"
         },
         {
           "p": "lovesanremo",
-          "t": "New Year's Eve in Bordighera: a packed square welcomes 2027",
-          "s": "More than two thousand people saw in the new year outdoors with music, dancing and a laser show.",
+          "t": "Sanremo Casino reaches 60 million euros as visitor numbers rise",
+          "s": "Sanremo's gaming house has taken in 60 million euros. More people are walking through its doors too.",
+          "d": "2027-01-02",
+          "u": "https://lovesanremo.eu/en/news/sanremo-il-casino-a-quota-60-milioni-e-con-piu-visitatori/",
+          "i": "https://lovesanremo.eu/img/loc-sanremo.jpg"
+        },
+        {
+          "p": "lovelignano",
+          "t": "Europas Sportjugend und Lignano Sabbiadoro: das Jahr 2027 im Blick",
+          "s": "Der Badeort Lignano Sabbiadoro steht in Verbindung mit dem European Youth Olympic Festival 2027. Einzelheiten zum Programm liegen uns nicht vor.",
+          "d": "2027-01-02",
+          "u": "https://lovelignano.eu/de/news/lignano-sabbiadoro-e-il-festival-olimpico-giovanile-europeo-appuntamen/",
+          "i": "https://lovelignano.eu/img/loc-sabbiadoro.jpg"
+        },
+        {
+          "p": "lovesalento",
+          "t": "A new Lecce website sheds light on Salento's unseen lives",
+          "s": "Migrantes Lecce has a new website that aims to give a voice to people who often go unnoticed.",
+          "d": "2027-01-02",
+          "u": "https://lovesalento.eu/en/news/migrantes-lecce-va-online-per-raccontare-chi-resta-ai-margini-dello-sg/",
+          "i": "https://lovesalento.eu/img/loc-lecce.jpg"
+        },
+        {
+          "p": "lovecortina",
+          "t": "Laufen auf Bergpfaden: Delicious Trail Dolomiti 2027 bei Cortina",
+          "s": "2027 steht rund um Cortina d'Ampezzo mit dem Delicious Trail Dolomiti das Trailrunning im Mittelpunkt. Was man vor der Reiseplanung prüfen sollte.",
+          "d": "2027-01-02",
+          "u": "https://lovecortina.eu/de/news/correre-sui-sentieri-di-cortina-nel-2027-c-e-il-delicious-trail-dolomi/",
+          "i": "https://lovecortina.eu/img/loc-cortina.jpg"
+        },
+        {
+          "p": "lovecourmayeur",
+          "t": "Mont Blanc: Große Lawinengefahr am Samstag, 2. Januar",
+          "s": "Starke Schneefälle verschärfen die Lage im Aostatal. In den Tälern am Mont Blanc gilt Gefahrenstufe 4. Abseits der Pisten ist große Vorsicht nötig.",
+          "d": "2027-01-02",
+          "u": "https://lovecourmayeur.eu/de/news/monte-bianco-sabato-2-gennaio-pericolo-valanghe-forte/",
+          "i": "https://lovecourmayeur.eu/img/loc-courmayeur.jpg"
+        },
+        {
+          "p": "loveformentera",
+          "t": "Verse gegen die Rache: die Stimme eines Bauern aus Formentera",
+          "s": "Ein Landwirt der Insel schilderte den Schrecken der Repression in Versen und bat darum, keine Vergeltung zu üben.",
+          "d": "2027-01-02",
+          "u": "https://loveformentera.eu/de/news/versi-contro-la-vendetta-la-voce-di-un-contadino-di-formentera/",
+          "i": "https://loveformentera.eu/img/hero-1.jpg"
+        },
+        {
+          "p": "loveiseo",
+          "t": "Wieder im Castello Oldofredi: \"Metti in salvo l'autore\" in Iseo",
+          "s": "Die Initiative \"Metti in salvo l'autore\" (auf Deutsch etwa \"Rette den Autor\") kehrt ins Castello Oldofredi in Iseo zurück. Termine und Programm sind noch nicht bekannt.",
           "d": "2027-01-01",
-          "u": "https://lovesanremo.eu/en/news/capodanno-a-bordighera-piazza-gremita-per-l-arrivo-del-2027/",
-          "i": "https://lovesanremo.eu/img/loc-bordighera.jpg"
+          "u": "https://loveiseo.eu/de/news/iseo-metti-in-salvo-l-autore-si-ripresenta-al-castello-oldofredi/",
+          "i": "https://loveiseo.eu/img/is-iseo.jpg"
+        },
+        {
+          "p": "lovecomo",
+          "t": "Gratis in die Oper: Junge Stimmen singen am Dreikönigstag in Como",
+          "s": "Am 6. Januar 2027 um 15.30 Uhr ist das Finale des AsLiCo-Gesangswettbewerbs im Teatro Sociale öffentlich. Der Eintritt ist frei, eine Reservierung ist Pflicht.",
+          "d": "2027-01-01",
+          "u": "https://lovecomo.eu/de/news/epifania-all-opera-a-como-la-finale-delle-giovani-voci-e-gratuita/",
+          "i": "https://lovecomo.eu/img/co-como.jpg"
         },
         {
           "p": "lovericcione",
@@ -1622,20 +1678,12 @@
           "i": "https://lovejesolo.eu/img/loc-lido.jpg"
         },
         {
-          "p": "lovelignano",
-          "t": "Lignano ehrt Ornella Vanoni und Gino Paoli",
-          "s": "In Lignano ist eine Hommage mit dem Titel Senza fine den italienischen Musikgrößen Ornella Vanoni und Gino Paoli gewidmet.",
-          "d": "2027-01-01",
-          "u": "https://lovelignano.eu/de/news/lignano-rende-omaggio-a-vanoni-e-paoli/",
-          "i": "https://lovelignano.eu/img/loc-sabbiadoro.jpg"
-        },
-        {
           "p": "loveamalfi",
-          "t": "Silvester in Positano: Die Gemeinde bittet, auf Böller zu verzichten",
-          "s": "Kurz vor dem Jahreswechsel ruft die Gemeinde Positano dazu auf, keine Böller zu zünden. Ein Fest soll niemandem Angst machen.",
+          "t": "Ravello begrüßt 2027 mit Musik in der Villa Rufolo",
+          "s": "Am Abend des 1. Januar 2027 findet in der Villa Rufolo das Neujahrskonzert statt. Eine Gelegenheit, das Jahr in Ravello musikalisch zu beginnen.",
           "d": "2027-01-01",
-          "u": "https://loveamalfi.eu/de/news/positano-chiede-un-capodanno-senza-botti-che-spaventano/",
-          "i": "https://loveamalfi.eu/img/hero-2.jpg"
+          "u": "https://loveamalfi.eu/de/news/ravello-apre-il-2027-in-musica-a-villa-rufolo/",
+          "i": "https://loveamalfi.eu/img/loc-ravello.jpg"
         },
         {
           "p": "lovecapri",
@@ -1646,14 +1694,6 @@
           "i": "https://lovecapri.eu/img/loc-capri.jpg"
         },
         {
-          "p": "lovesalento",
-          "t": "Thirty soldiers due in Lecce as the new year begins",
-          "s": "From 1 January, Lecce can count on 30 military personnel under the Safe Streets operation, known as Strade Sicure.",
-          "d": "2027-01-01",
-          "u": "https://lovesalento.eu/en/news/sicurezza-a-lecce-trenta-soldati-in-arrivo-con-il-nuovo-anno/",
-          "i": "https://lovesalento.eu/img/loc-lecce.jpg"
-        },
-        {
           "p": "lovesmeralda",
           "t": "Viel Sonne: Porto Cervo zählt zu Europas Top Ten",
           "s": "Der bekannte Ort an der Costa Smeralda auf Sardinien ist das einzige italienische Ziel unter den zehn sonnigsten in Europa.",
@@ -1662,52 +1702,12 @@
           "i": "https://lovesmeralda.eu/img/loc-portocervo.jpg"
         },
         {
-          "p": "lovecortina",
-          "t": "Drei Zinnen: Der Name Kolibris an der Großen Zinne",
-          "s": "Der Name Kolibris steht in Verbindung mit der Großen Zinne in der Gruppe der Drei Zinnen in den Dolomiten.",
-          "d": "2027-01-01",
-          "u": "https://lovecortina.eu/de/news/tre-cime-sulla-grande-di-lavaredo-spunta-il-nome-kolibris/",
-          "i": "https://lovecortina.eu/img/loc-misurina.jpg"
-        },
-        {
           "p": "lovecampiglio",
           "t": "Anzahlungen im Alpen Suite Hotel: Verbraucherverband Codici setzt sich für Rückerstattung ein",
           "s": "Der italienische Verbraucherverband Codici wird wegen der Rückzahlung von Anzahlungen beim Alpen Suite Hotel in Madonna di Campiglio aktiv.",
           "d": "2027-01-01",
           "u": "https://lovecampiglio.eu/de/news/caparre-all-alpen-suite-hotel-l-associazione-codici-si-muove-per-i-rim/",
           "i": "https://lovecampiglio.eu/img/loc-campiglio.jpg"
-        },
-        {
-          "p": "lovecourmayeur",
-          "t": "Mehr Schutz vor Steinschlag auf der A5 Richtung Mont Blanc",
-          "s": "Auf der Autobahn zwischen Aosta und dem Mont-Blanc-Tunnel wurde eine neue Steinschlagschutzbarriere installiert.",
-          "d": "2027-01-01",
-          "u": "https://lovecourmayeur.eu/de/news/a5-verso-il-monte-bianco-arriva-una-nuova-protezione-contro-la-caduta/",
-          "i": "https://lovecourmayeur.eu/img/loc-bianco.jpg"
-        },
-        {
-          "p": "loveformentera",
-          "t": "Kalender «Pinta Europa» 2027: So viele Teilnehmer wie nie",
-          "s": "Die Ausgabe 2027 des Kalenders «Pinta Europa» verzeichnet eine Rekordbeteiligung.",
-          "d": "2027-01-01",
-          "u": "https://loveformentera.eu/de/news/calendario-pinta-europa-2027-mai-cosi-tanti-partecipanti/",
-          "i": "https://loveformentera.eu/img/hero-3.jpg"
-        },
-        {
-          "p": "lovecomo",
-          "t": "Mit dem Auto zwischen Comer See und Schweiz: Mautrabatt und Vignette Anfang 2027",
-          "s": "Die halbierte Maut für häufige Nutzer der Umfahrungen von Como und Varese gilt bis 31. März 2027. Die Schweizer Vignette 2026 bleibt noch den ganzen Januar gültig.",
-          "d": "2026-12-31",
-          "u": "https://lovecomo.eu/de/news/tra-como-e-la-svizzera-in-auto-sconto-in-tangenziale-e-vignetta-cosa-s/",
-          "i": "https://lovecomo.eu/img/co-como.jpg"
-        },
-        {
-          "p": "lovemaggiore",
-          "t": "Silvester unter freiem Himmel: Arona und Orta feiern auf der Piazza",
-          "s": "Livemusik, DJ-Sets und ein Glas zum Anstoßen: Vom Ortasee bis nach Arona am Lago Maggiore wird zum Jahreswechsel im Freien gefeiert.",
-          "d": "2026-12-31",
-          "u": "https://lovemaggiore.eu/de/news/capodanno-all-aperto-ad-arona-e-a-orta-si-brinda-in-piazza/",
-          "i": "https://lovemaggiore.eu/img/loc-arona.jpg"
         },
         {
           "p": "loveforte",
@@ -1759,19 +1759,59 @@
         },
         {
           "p": "lovegarda",
-          "t": "Bardolino belohnt gute Leistungen: Stipendien für Schüler und Studierende ausgeschrieben",
-          "s": "Die Gemeinde Bardolino am Gardasee vergibt Stipendien für das Schul- und Studienjahr 2025/2026. Anträge sind bis Freitag, 15. Januar 2027, möglich.",
-          "d": "2027-01-01",
-          "u": "https://lovegarda.eu/de/news/bardolino-premia-il-merito-scolastico-aperto-il-bando-per-le-borse-di/",
-          "i": "https://lovegarda.eu/img/hero-2.jpg"
+          "t": "Tremosine: Ampelverkehr auf der Straße nach Tignale ab Januar",
+          "s": "Vom 11. Januar bis 26. Februar 2027 ist die Provinzstraße 38 werktags nur abwechselnd in eine Richtung befahrbar. Auch Stopps bis zu 15 Minuten sind möglich.",
+          "d": "2027-01-02",
+          "u": "https://lovegarda.eu/de/news/tremosine-sette-settimane-di-semafori-e-movieri-sulla-strada-per-tigna/",
+          "i": "https://lovegarda.eu/img/hero-1.jpg"
         },
         {
           "p": "loveportofino",
-          "t": "Portofino: Neujahrskonzert mit dem Coro Mani Bianche und Sofia Liguori",
-          "s": "In Portofino steht ein Neujahrskonzert auf dem Programm. Mitwirkende sind der Chor Coro Mani Bianche und Sofia Liguori.",
+          "t": "Silvester in Rapallo: Kinderschminken in der Villa Devoto",
+          "s": "Zum Jahreswechsel lädt die Villa Devoto in Rapallo zu einem kostenlosen Fest mit Kinderschminken für Familien ein.",
+          "d": "2027-01-02",
+          "u": "https://loveportofino.eu/de/news/rapallo-a-capodanno-i-bambini-si-colorano-il-viso-a-villa-devoto/",
+          "i": "https://loveportofino.eu/img/loc-rapallo.jpg"
+        },
+        {
+          "p": "lovesanremo",
+          "t": "Ventimiglia welcomes 2027 as 123 swimmers plunge in at Le Calandre",
+          "s": "The new year began with a winter dip at Le Calandre beach. Nico Martinetto is once again the Golden Walrus.",
+          "d": "2027-01-02",
+          "u": "https://lovesanremo.eu/en/news/capodanno-in-acqua-a-ventimiglia-alle-calandre-si-tuffano-in-123/",
+          "i": "https://lovesanremo.eu/img/loc-ventimiglia.jpg"
+        },
+        {
+          "p": "lovelignano",
+          "t": "Gospel zum Dreikönigstag im Dom von Lignano",
+          "s": "Am Mittwoch, dem 6. Januar 2027, treten die Harmony Gospel Singers im Dom von Lignano auf.",
+          "d": "2027-01-02",
+          "u": "https://lovelignano.eu/de/news/epifania-in-musica-il-gospel-risuona-nel-duomo-di-lignano/",
+          "i": "https://lovelignano.eu/img/loc-sabbiadoro.jpg"
+        },
+        {
+          "p": "lovecourmayeur",
+          "t": "Außergewöhnlicher Schneefall im Aostatal: Probleme in Courmayeur und La Thuile",
+          "s": "Das Jahr 2027 beginnt mit ungewöhnlich viel Schnee. Aosta ist tief verschneit, und auch aus zwei bekannten Bergorten werden große Schwierigkeiten gemeldet.",
+          "d": "2027-01-02",
+          "u": "https://lovecourmayeur.eu/de/news/neve-eccezionale-in-valle-d-aosta-disagi-a-courmayeur-e-la-thuile/",
+          "i": "https://lovecourmayeur.eu/img/loc-courmayeur.jpg"
+        },
+        {
+          "p": "loveiseo",
+          "t": "Corte Franca: Vier Dörfer, Weinberge und alte Herrenhäuser",
+          "s": "Die Gemeinde in der Franciacorta, nur wenige Kilometer vom Iseosee entfernt, besteht aus vier Ortsteilen mit jeweils eigenem Charakter.",
           "d": "2027-01-01",
-          "u": "https://loveportofino.eu/de/news/portofino-musica-di-capodanno-con-il-coro-mani-bianche-e-sofia-liguori/",
-          "i": "https://loveportofino.eu/img/hero-1.jpg"
+          "u": "https://loveiseo.eu/de/news/corte-franca-un-paese-in-quattro-tappe-tra-vigne-e-antiche-dimore/",
+          "i": "https://loveiseo.eu/img/is-franciacorta.jpg"
+        },
+        {
+          "p": "lovecomo",
+          "t": "Akustischer Abend am See: Mario Venuti in Cernobbio",
+          "s": "Am Samstag, 2. Januar, spielt der sizilianische Liedermacher von 21 bis 23 Uhr in der Villa d'Este beim letzten Abend der Jazz Nights. Reservierung erforderlich.",
+          "d": "2027-01-01",
+          "u": "https://lovecomo.eu/de/news/cernobbio-una-serata-acustica-sul-lago-con-mario-venuti/",
+          "i": "https://lovecomo.eu/img/co-cernobbio.jpg"
         },
         {
           "p": "lovericcione",
@@ -1790,19 +1830,11 @@
           "i": "https://lovejesolo.eu/img/loc-lido.jpg"
         },
         {
-          "p": "lovelignano",
-          "t": "Meer für alle in Lignano: Sea4All knackt die Marke von 10.000",
-          "s": "Die Initiative für ein Meer, das allen offensteht, zählt seit 1987 mehr als 10.000 Personentage.",
-          "d": "2027-01-01",
-          "u": "https://lovelignano.eu/de/news/sea4all-a-lignano-superata-quota-10-000-nel-conto-iniziato-nel-1987/",
-          "i": "https://lovelignano.eu/img/loc-sabbiadoro.jpg"
-        },
-        {
           "p": "loveamalfi",
-          "t": "Silvester in Nocelle: Auf dem Dorfplatz erklingt der „Canto del Corriere“",
-          "s": "In Nocelle, einem Ortsteil von Positano, wird Silvester auf dem Platz begangen, mit dem Gesang namens „Canto del Corriere“ im Mittelpunkt.",
+          "t": "Silvester in Positano: Die Gemeinde bittet, auf Böller zu verzichten",
+          "s": "Kurz vor dem Jahreswechsel ruft die Gemeinde Positano dazu auf, keine Böller zu zünden. Ein Fest soll niemandem Angst machen.",
           "d": "2027-01-01",
-          "u": "https://loveamalfi.eu/de/news/nocelle-saluta-l-anno-in-piazza-con-il-canto-del-corriere/",
+          "u": "https://loveamalfi.eu/de/news/positano-chiede-un-capodanno-senza-botti-che-spaventano/",
           "i": "https://loveamalfi.eu/img/hero-2.jpg"
         },
         {
@@ -1815,11 +1847,11 @@
         },
         {
           "p": "lovesalento",
-          "t": "A baby boy opens 2027 in Scorrano",
-          "s": "Salento's first baby of the year is a boy, born in Scorrano at 12:01 am.",
+          "t": "Thirty soldiers due in Lecce as the new year begins",
+          "s": "From 1 January, Lecce can count on 30 military personnel under the Safe Streets operation, known as Strade Sicure.",
           "d": "2027-01-01",
-          "u": "https://lovesalento.eu/en/news/scorrano-da-il-benvenuto-al-2027-con-un-bambino/",
-          "i": "https://lovesalento.eu/img/hero-4.jpg"
+          "u": "https://lovesalento.eu/en/news/sicurezza-a-lecce-trenta-soldati-in-arrivo-con-il-nuovo-anno/",
+          "i": "https://lovesalento.eu/img/loc-lecce.jpg"
         },
         {
           "p": "lovesmeralda",
@@ -1831,51 +1863,27 @@
         },
         {
           "p": "lovecortina",
-          "t": "Eis und Parkchaos in Cortina: Auf dem Stellplatz in der Via dello Stadio bleiben Autos hängen",
-          "s": "Über die Feiertage reichen die Parkplätze nicht. In der Via dello Stadio stecken Autos auf dem Eis fest, während Busse und Skibus wenig genutzt werden.",
+          "t": "Drei Zinnen: Der Name Kolibris an der Großen Zinne",
+          "s": "Der Name Kolibris steht in Verbindung mit der Großen Zinne in der Gruppe der Drei Zinnen in den Dolomiten.",
           "d": "2027-01-01",
-          "u": "https://lovecortina.eu/de/news/cortina-ghiaccio-e-auto-ovunque-in-via-dello-stadio-la-sosta-diventa-u/",
-          "i": "https://lovecortina.eu/img/loc-cortina.jpg"
-        },
-        {
-          "p": "lovecourmayeur",
-          "t": "KebAlps: In La Thuile trifft der Kebab auf Fontina-Käse",
-          "s": "Zwei junge Brüder stecken hinter KebAlps, einer Idee aus La Thuile, die Kebab mit dem bekanntesten Käse des Aostatals verbindet.",
-          "d": "2027-01-01",
-          "u": "https://lovecourmayeur.eu/de/news/kebalps-a-la-thuile-il-kebab-parla-valdostano-con-la-fontina/",
-          "i": "https://lovecourmayeur.eu/img/loc-pre.jpg"
+          "u": "https://lovecortina.eu/de/news/tre-cime-sulla-grande-di-lavaredo-spunta-il-nome-kolibris/",
+          "i": "https://lovecortina.eu/img/loc-misurina.jpg"
         },
         {
           "p": "loveformentera",
-          "t": "Raue See zum Jahresbeginn: Wetterwarnung Gelb für Formentera bis Sonntag",
-          "s": "Zwei bis drei Meter hohe Wellen und Wind: Die Warnung gilt für Formentera und Ibiza von Freitag, 1., bis Sonntag, 3. Januar 2027.",
+          "t": "Kalender «Pinta Europa» 2027: So viele Teilnehmer wie nie",
+          "s": "Die Ausgabe 2027 des Kalenders «Pinta Europa» verzeichnet eine Rekordbeteiligung.",
           "d": "2027-01-01",
-          "u": "https://loveformentera.eu/de/news/mare-mosso-a-inizio-anno-allerta-gialla-a-formentera-fino-a-domenica/",
-          "i": "https://loveformentera.eu/img/hero-2.jpg"
-        },
-        {
-          "p": "loveiseo",
-          "t": "Val Palot wieder direkt erreichbar: Bergstraße nach Felssturz eröffnet",
-          "s": "In Pisogne ist die Strada di Mora wieder offen, die Hauptverbindung ins Val Palot und zu den Ortsteilen Fraine und Sonvico. Die Arbeiten kosteten 1,8 Millionen Euro.",
-          "d": "2026-12-31",
-          "u": "https://loveiseo.eu/de/news/val-palot-si-torna-a-salire-da-mora-finito-l-isolamento-dopo-la-frana/",
-          "i": "https://loveiseo.eu/img/is-lovere.jpg"
-        },
-        {
-          "p": "lovecomo",
-          "t": "Neujahr in Argegno: Ein ganzes Dorf wird zur lebenden Krippe",
-          "s": "Am 1. Januar zeigt die Altstadt von Argegno \"I Capell\", eine lebende Krippe mit Szenen von der Geburt und aus dem Leben Jesu.",
-          "d": "2026-12-31",
-          "u": "https://lovecomo.eu/de/news/capodanno-ad-argegno-il-borgo-diventa-un-presepe-vivente/",
-          "i": "https://lovecomo.eu/img/co-villa.jpg"
+          "u": "https://loveformentera.eu/de/news/calendario-pinta-europa-2027-mai-cosi-tanti-partecipanti/",
+          "i": "https://loveformentera.eu/img/hero-3.jpg"
         },
         {
           "p": "lovemaggiore",
-          "t": "Voci e Luci: Abendfahrten, Bummelzüge und Theaterführungen an zwei Seen",
-          "s": "Die Veranstaltungsreihe \"Voci e Luci\" (Stimmen und Lichter) bietet am Lago Maggiore und am Ortasee abendliche Schiffsfahrten, kleine Ausflugsbahnen und szenische Führungen.",
+          "t": "Silvester unter freiem Himmel: Arona und Orta feiern auf der Piazza",
+          "s": "Livemusik, DJ-Sets und ein Glas zum Anstoßen: Vom Ortasee bis nach Arona am Lago Maggiore wird zum Jahreswechsel im Freien gefeiert.",
           "d": "2026-12-31",
-          "u": "https://lovemaggiore.eu/de/news/voci-e-luci-sui-laghi-maggiore-e-d-orta-esperienze-in-battello-in-tren/",
-          "i": "https://lovemaggiore.eu/img/hero-2.jpg"
+          "u": "https://lovemaggiore.eu/de/news/capodanno-all-aperto-ad-arona-e-a-orta-si-brinda-in-piazza/",
+          "i": "https://lovemaggiore.eu/img/loc-arona.jpg"
         },
         {
           "p": "loveforte",
@@ -1884,14 +1892,6 @@
           "d": "2026-12-31",
           "u": "https://loveforte.eu/de/news/fabrizio-guidi-porta-le-sue-sculture-narrate-a-forte-dei-marmi/",
           "i": "https://loveforte.eu/img/loc-forte.jpg"
-        },
-        {
-          "p": "lovesanremo",
-          "t": "Seeing in the New Year in Bussana: church celebrations planned",
-          "s": "Bussana, part of Sanremo, is marking the end of the year and the feast of Mary, Mother of God, with religious celebrations.",
-          "d": "2026-12-31",
-          "u": "https://lovesanremo.eu/en/news/capodanno-di-fede-a-bussana-in-programma-le-celebrazioni-religiose/",
-          "i": "https://lovesanremo.eu/img/loc-sanremo.jpg"
         }
       ]
     }
